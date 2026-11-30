@@ -1,6 +1,6 @@
 # Game Center の実績のバッジ「関取」の描きなおし：前かけのまん中の丸い花を波の模様に
 
-状態：依頼中
+状態：済
 依頼日：2026-11-30
 依頼したチャット：【sumo】
 やり方：編集（元の絵を直す）
@@ -25,4 +25,4 @@ Edit this image. Remove the round flower emblem in the upper middle of the ivory
 - 元の絵は gc-badge-2.png の左下のマスを 1024 に拡大したもの。取りこみは gc-badge-1 と同じ（緑を抜く → 墨 #201E1B の 1024×1024 のまん中に80%）。sumo-game の docs/kobo/achievements/sumo_sekitori.png
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 合格（11/30）。丸い花が消えて波の模様だけになった

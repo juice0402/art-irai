@@ -1,6 +1,6 @@
 # アプリのアイコン 海外向けの案 C：墨の地に朱の筆の円、その中でぶつかる紙相撲の力士2人
 
-状態：依頼中
+状態：済
 依頼日：2026-11-30
 依頼したチャット：【sumo】
 やり方：新しく描く
@@ -25,4 +25,4 @@ A square mobile app icon, full-bleed artwork with no border, no rounded corners 
 - 候補 A（app-icon）・B（app-icon-b）と並べて、しょーくんが1つに決める。取りこみは 1024×1024 の RGB（透明なし）にして sumo-game の docs/kobo/icon.png
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 11/30：絵はよい。しょーくんは案 A をえらんだ（app-icon-2 でまわしを直す）ので使わない
