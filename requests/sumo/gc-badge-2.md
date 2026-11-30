@@ -1,6 +1,6 @@
 # Game Center の実績のバッジ その2：藍の判子3つ・金の判子3つ
 
-状態：依頼中
+状態：済
 依頼日：2026-11-30
 依頼したチャット：【sumo】
 やり方：新しく描く
@@ -26,4 +26,4 @@ A game achievement badge asset sheet on a flat solid pure green background (#00F
 - 取りこむときは gc-badge-1 と同じ（3×2 に切る → 緑を抜く → 墨 #201E1B の 1024×1024 のまん中）
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 11/30：左下（関取）のほかの5つは合格。関取は前かけのまん中の丸い花が菊の紋に見えるので、gc-badge-sekitori.md で描きなおし（しょーくん「書き換えよっか」）

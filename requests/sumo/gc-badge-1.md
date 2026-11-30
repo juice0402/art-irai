@@ -1,6 +1,6 @@
 # Game Center の実績のバッジ その1：朱の判子4つ・藍の判子2つ
 
-状態：依頼中
+状態：済
 依頼日：2026-11-30
 依頼したチャット：【sumo】
 やり方：新しく描く
@@ -26,4 +26,4 @@ A game achievement badge asset sheet on a flat solid pure green background (#00F
 - 取りこむときは 3×2 に切って緑を抜き、墨 #201E1B の 1024×1024 の四角のまん中に置く（Game Center は丸く見せるので、判子は四角の 80% くらい）。sumo-game の docs/kobo/achievements/<id>.png
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 合格（11/30）。6つとも使う（緑を抜いて墨の 1024 の四角のまん中に）
