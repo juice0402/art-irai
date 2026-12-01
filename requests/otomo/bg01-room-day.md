@@ -1,6 +1,6 @@
 # しおりの部屋・昼（人とマグのいない部屋。窓ガラスは緑）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-01
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -80,4 +80,5 @@ Avoid: any text, logos, watermarks or UI; any people; strong glow or flashy effe
 - 机の手前と窓わくの層は、Claude がこの絵から切り出す
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 12/1 合格（1回目・PR #407）。消していない所は元の絵とぴったり（ずれなし）。色は Claude が元の絵に合わせて使う
+- 取りこみ：otomo-game の art/source/ と tools/art/make_layers.py
