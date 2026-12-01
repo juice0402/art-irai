@@ -1,6 +1,6 @@
 # しおりの部屋の窓の外・春の夜（家の灯り・街灯）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-01
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -76,4 +76,5 @@ Avoid: any people; any text, logos, signs with letters, watermarks or UI; harsh 
 - 背景なので、英文は §11.2 の全文＋編集の指示
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 12/1 合格（1回目・PR #413）。家の灯り・街灯・照らされた桜。道と家の位置もずれなし
+- 取りこみ：otomo-game の art/source/ と tools/art/make_layers.py
