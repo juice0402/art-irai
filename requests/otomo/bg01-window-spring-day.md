@@ -1,6 +1,6 @@
 # しおりの部屋の窓の外・春の昼（外の景色だけ。画面いっぱいに広げる）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-01
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -81,4 +81,5 @@ Avoid: any people; any text, logos, signs with letters, watermarks or UI; oversa
 - 背景なので、英文は §11.2 の全文＋編集の指示
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 12/1 合格（1回目・PR #405）。窓の中の景色は元の絵と少しちがう（木の葉が多い）が、窓のうしろに重ねて自然。色は Claude が窓の所で元の絵に合わせる
+- 取りこみ：otomo-game の art/source/ と tools/art/make_layers.py

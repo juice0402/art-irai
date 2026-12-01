@@ -1,6 +1,6 @@
 # しおり・読む基準ポーズ（人だけ。ほかは緑）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-01
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -89,4 +89,5 @@ Avoid: changes to the approved hairstyle, face, clothing or body; exaggerated ex
 - 取りこむときに Claude が緑を抜いて、髪のふちの緑を戻す
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 12/1 合格（1回目・PR #408）。位置のずれなし。色が少し赤く濃くなったので、形だけ使い、色は元の絵からとる（マグにかくれていた袖だけ、この絵を色合わせして使う）
+- 取りこみ：otomo-game の art/source/ と tools/art/make_layers.py
