@@ -1,6 +1,6 @@
 # しおり・読む：話す口（口だけ）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-01
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -85,4 +85,5 @@ Avoid: changes to the approved hairstyle, face shape, head angle, clothing, hand
 - 編集なので、英文は §11.2＋§11.3 の全文＋編集の指示
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 12/1 合格（1回目・PR #417）。口のほかはずれなし。口のまわりだけ切り、こっちを見る目と組み合わせて使う
+- 取りこみ：otomo-game の art/source/ と tools/art/make_layers.py
