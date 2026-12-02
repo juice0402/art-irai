@@ -85,5 +85,5 @@ Avoid: changes to her face, eyes, expression, hairstyle, hands, fingers, book or
 - 瞬き・表情の差分は顔だけなので、この服にもそのまま重ねる。夜の版は Claude が作る
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- 12/2 Claude は合格（1回目・PR #422）。首から下の服の所だけ使い、顔・髪・手・本は基準ポーズのまま。昼・夜 × いる・いないで確かめた。しょーくんの OK 待ち（OK のあと季節の服を頼む）
+- 12/2 Claude は合格（1回目・PR #422）。首から下の服の所だけ使い、顔・髪・手・本は基準ポーズのまま。昼・夜 × いる・いないで確かめた。12/2 13:02 しょーくん「部屋着はOK」→ 季節の服を頼んだ
 - 取りこみ：otomo-game の art/source/ と tools/art/make_layers.py（枝 koibito）
