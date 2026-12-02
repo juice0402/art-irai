@@ -1,6 +1,6 @@
 # しおり・読む：夜の服（部屋着。人だけ・ほかは緑）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-02
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -85,4 +85,5 @@ Avoid: changes to her face, eyes, expression, hairstyle, hands, fingers, book or
 - 瞬き・表情の差分は顔だけなので、この服にもそのまま重ねる。夜の版は Claude が作る
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 12/2 Claude は合格（1回目・PR #422）。首から下の服の所だけ使い、顔・髪・手・本は基準ポーズのまま。昼・夜 × いる・いないで確かめた。しょーくんの OK 待ち（OK のあと季節の服を頼む）
+- 取りこみ：otomo-game の art/source/ と tools/art/make_layers.py（枝 koibito）
