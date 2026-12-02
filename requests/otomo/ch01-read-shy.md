@@ -1,6 +1,6 @@
 # しおり・読む：照れ（目をそらす・目と頬と口）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-02
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -84,4 +84,5 @@ Avoid: changes to the approved hairstyle, face shape, head angle, clothing, hand
 - Claude が目・頬・口のまわりを別々に切り、色を基準ポーズに合わせて重ねる。夜の版は Claude が作る
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 12/2 合格（1回目・PR #423）。顔が少し下にずれていた（眉・鼻で +4〜6）→ 同じやり方で目と頬・口のまわりだけ使った
+- 取りこみ：otomo-game の art/source/ と tools/art/make_layers.py（枝 koibito）
