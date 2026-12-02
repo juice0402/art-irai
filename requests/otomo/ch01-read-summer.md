@@ -1,6 +1,6 @@
 # しおり・読む：夏の服（人だけ・ほかは緑）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-02
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -84,4 +84,5 @@ Avoid: changes to her face, eyes, expression, hairstyle, hands, fingers, book or
 - 瞬き・表情の差分は顔だけなので、この服にもそのまま重ねる。夜の版は Claude が作る
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 12/2 Claude は合格（1回目・PR #427）。首から下は服の絵・首から上は基準ポーズのまま。首まわり・毛先・袖口を元の絵とアップでくらべ、昼・夜 × いる・いないで確かめた。しょーくんの OK 待ち
+- 取りこみ：otomo-game の art/source/ と tools/art/make_layers.py（枝 koibito）
