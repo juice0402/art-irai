@@ -1,6 +1,6 @@
 # こはるの窓の外・秋のくもり
 
-状態：依頼中
+状態：済
 依頼日：2026-12-03
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -75,4 +75,4 @@ Avoid: people or characters; oversaturated colors, strong glow or flashy effects
 - 届いたら：`python3 tools/check/check_look.py scene bg02-window-autumn-cloudy --from bg02-window-autumn-day`（作品の基準 `art/standard.json` にそろっているか）
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 12/4 受けとった。目印 0.25〜0.5px。合格
