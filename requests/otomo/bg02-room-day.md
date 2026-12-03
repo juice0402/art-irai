@@ -1,6 +1,6 @@
 # こはるの部屋・昼（人とタブレットとマグのいない部屋。窓ガラスは緑）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-03
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -76,4 +76,4 @@ Avoid: people or characters; oversaturated colors, strong glow or flashy effects
 - 部屋の層（BG02_ROOM_DAY）と机の手前（BG02_DESK_FG）のもと。夜の部屋はこの絵から
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 12/3 受けとった。カメラ 0.25〜0.5px・人とタブレットとマグなし・窓ガラスは緑。合格
