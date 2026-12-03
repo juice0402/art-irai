@@ -1,6 +1,6 @@
 # こはるの部屋の窓の外・春の昼（外の景色だけ。画面いっぱいに広げる）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-03
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -76,4 +76,4 @@ Avoid: people or characters; oversaturated colors, strong glow or flashy effects
 - 窓の外の層（BG02_WINDOW_SPRING_DAY）。夜・季節・天気はこの絵から（docs/recipe.md の「季節・天気」）
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 12/3 受けとった。窓から見える所は 0.5px。色はうすめ（-28%）だが make_layers で完成画面の色に合わせる。合格
