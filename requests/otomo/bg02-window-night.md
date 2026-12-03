@@ -1,6 +1,6 @@
 # こはるの部屋の窓の外・春の夜（家の灯り・街灯）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-03
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -76,4 +76,4 @@ Avoid: people or characters; oversaturated colors, strong glow or flashy effects
 - 夜の窓の外（BG02_WINDOW_NIGHT）
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 12/3 受けとった。家と山の目印 0.5〜1px。色の濃さ +40% は夜の灯り（ゲームの中で見て OK）
