@@ -1,6 +1,6 @@
 # 部屋・くもりの昼（陽だまりをなくす）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-03
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -77,4 +77,4 @@ Avoid: people or characters; oversaturated colors, strong glow or flashy effects
 - 雨の日もこの部屋。雨の粒・ガラスの水滴・時間の色は Claude がコードで足す
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 12/3 受けとった。check_look.py scene のカメラ ✅（0.25〜0.75px）。色の濃さの ⚠️ は季節・天気のちがい（目で見て OK）。しょーくんの OK はゲームの画面で
