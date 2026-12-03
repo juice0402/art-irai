@@ -1,6 +1,6 @@
 # こはる・描く：話す口（口だけ）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-03
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -92,4 +92,4 @@ Avoid: changes to the face outline, hairstyle, clothing or body; exaggerated exp
 - 届いたら measure.py face で目と口だけ使う（art-pipeline の「表情の差分」）
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 12/3 受けとった。口 shift [1, 0.75]。check_art faces 0
