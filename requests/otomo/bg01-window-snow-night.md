@@ -1,6 +1,6 @@
 # 窓の外・雪がつもった冬の夜（冬の夜に雪を・雪の昼と同じつもり方）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-03
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -77,4 +77,4 @@ Avoid: people or characters; oversaturated colors, strong glow or flashy effects
 - 昼と夜・晴れとくもりは、ゲームの中でまぜて切りかえる（木の形がずれると、まぜたときに二重に見える）
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 12/3 受けとった。check_look.py scene のカメラ ✅（0.5px）・明るさ +5。ゲームに組みこんだ（otomo-game PR #18）。しょーくんの OK はゲームの画面で
