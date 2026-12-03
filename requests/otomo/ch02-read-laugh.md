@@ -1,6 +1,6 @@
 # こはる・描く：うれしくて目を細めて笑う（目と頬と口）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-03
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -92,4 +92,4 @@ Avoid: changes to the face outline, hairstyle, clothing or body; exaggerated exp
 - 届いたら measure.py face で目と口だけ使う（art-pipeline の「表情の差分」）
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 12/4 受けとった。目は blink_big・口は mouth_open（shift [0.75, 1]）。faces 0
