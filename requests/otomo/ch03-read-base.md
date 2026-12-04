@@ -1,6 +1,6 @@
 # あおい・仕事の基準ポーズ（人だけ。ほかは緑・完成画面 B4 から）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-04
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -23,7 +23,7 @@
 
 ## 発注票（仕様書 v0.3 §12）
 
-- ASSET_ID：CH03_WORK_BASE
+- ASSET_ID：CH03_READ_BASE
 - ASSET_TYPE：キャラクター（基準ポーズ。§13 の5）
 - CHARACTER_ID：CH03（）
 - REFERENCE_FILES：sources/otomo/ch03-spring-kv-b4.png・sources/otomo/ch03_ref.png
