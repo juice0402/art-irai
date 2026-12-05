@@ -1,6 +1,6 @@
 # あおい・ノートPC：こちらを見てほほえむ（目と口）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-05
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -93,4 +93,4 @@ Avoid: changes to the face outline, hairstyle, clothing or body; exaggerated exp
 - 前髪が左の目に少しかかっている。目のまわりの前髪は KV のものだけ（eye_core）
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 12/5 取りこみ：顔はずれていない（眉・鼻 1px 以内）。目と口だけ使う（otomo-game の chars/ch03/art.json の face.parts）
