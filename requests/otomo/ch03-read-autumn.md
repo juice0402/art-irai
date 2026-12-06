@@ -1,6 +1,6 @@
 # あおい・ノートPC：秋の服（人だけ・ほかは緑）（基準ポーズから）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-06
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -94,3 +94,4 @@ Avoid: changes to the face, eyes, expression, hairstyle, hands, fingers or body 
 
 ## Claude の確認（ここは依頼したチャットが書く）
 - まだ
+- 12/6 取りこみ：合格（12/6 届いた・見た目の点検 OK・ゲームに入れた）。otomo-game の chars/ch03
