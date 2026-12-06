@@ -1,6 +1,6 @@
 # あおいの窓の外・夏の昼
 
-状態：依頼中
+状態：済
 依頼日：2026-12-05
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -76,3 +76,4 @@ Avoid: people or characters; oversaturated colors, strong glow or flashy effects
 
 ## Claude の確認（ここは依頼したチャットが書く）
 - まだ
+- 12/6 取りこみ：合格（カメラ 0.25〜0.5px・色の濃さ +54%＝こはるの夏 +63% と同じくらい）。otomo-game の chars/ch03（季節の窓の外）
