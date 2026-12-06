@@ -1,6 +1,6 @@
 # あおいの窓の外・冬の昼（雪なし）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-05
 依頼したチャット：【otomo】
 やり方：編集（元の絵を直す）
@@ -76,3 +76,4 @@ Avoid: people or characters; oversaturated colors, strong glow or flashy effects
 
 ## Claude の確認（ここは依頼したチャットが書く）
 - まだ
+- 12/6 取りこみ：合格（冬の窓：カメラ 0.25〜0.5px・色の濃さ -43%＝しおりの冬と同じ／夏の服：首から上のずれ 0.5px・しょーくんの OK 待ち）。otomo-game の chars/ch03
