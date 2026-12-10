@@ -1,6 +1,6 @@
 # むかいの席のアプリのアイコン：マグと湯気（ロゴのしるしを絵に）
 
-状態：依頼中
+状態：済
 依頼日：2026-12-11
 依頼したチャット：【otomo】
 やり方：新しく描く
@@ -33,4 +33,4 @@ Composition: the mug and the steam are centered and fill about 60 percent of the
 - 取りこみ：1024×1024 でなければ、まんなかを四角に切って 1024×1024 の PNG（透明なし・RGB）→ otomo-game の docs/kobo/icon.png
 
 ## Claude の確認（ここは依頼したチャットが書く）
-- まだ
+- 12/11 合格（PR #807 の1回目・1024×1024）。しょーくんが3案（ロゴそのまま・この絵・この絵を少し大きく）から「少し大きく」をえらんだ＝まんなか (520,545) の 820 四方を 1024×1024 の PNG に → otomo-game の docs/kobo/icon.png（PR #33）
