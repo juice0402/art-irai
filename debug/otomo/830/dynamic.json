@@ -1,0 +1,4120 @@
+{
+ "info": {
+  "repo": "otomo-game",
+  "kigou": "otomo",
+  "branch": "debug-824",
+  "want": [
+   "見た目",
+   "連打",
+   "重さ"
+  ],
+  "opens": [
+   "index.html?char=ch03",
+   "index.html?check&shot=snow",
+   "index.html?check&shot=night",
+   "index.html?check&shot=desk"
+  ],
+  "cmds": [
+   "node tools/build.mjs"
+  ]
+ },
+ "files": {
+  "files": 2116,
+  "total_kb": 657241,
+  "index_kb": 301,
+  "base64": 0,
+  "biggest": [
+   [
+    "art/source/bg01-window-spring-day.png",
+    3610
+   ],
+   [
+    "art/source/bg02-window-snow-day.png",
+    3536
+   ],
+   [
+    "art/source/bg01-window-summer-day.png",
+    3427
+   ],
+   [
+    "art/source/bg02-window-summer-day.png",
+    3403
+   ],
+   [
+    "art/source/bg01-window-spring-cloudy.png",
+    3402
+   ]
+  ]
+ },
+ "views": [
+  {
+   "view": "phone 390×844",
+   "url": "http://127.0.0.1:8123/index.html?char=ch03",
+   "load_s": 0.22,
+   "shot": "phone.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.stage",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-window",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      166,
+      603,
+      406,
+      825
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      166,
+      603,
+      406,
+      825
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-outside",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      167,
+      605,
+      481,
+      824
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-room",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-roomsun",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-char",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.breath",
+     "rect": [
+      -29,
+      276,
+      472,
+      690
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer",
+     "rect": [
+      -72,
+      285,
+      463,
+      678
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      -72,
+      285,
+      463,
+      678
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.with-person",
+     "rect": [
+      -29,
+      276,
+      470,
+      690
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer",
+     "rect": [
+      -71,
+      285,
+      136,
+      678
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      -71,
+      285,
+      136,
+      678
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-desk",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -81,
+      0,
+      9,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-sun",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-prop",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -55,
+      298,
+      -8,
+      630
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -30,
+      315,
+      134,
+      607
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -57,
+      174,
+      -8,
+      303
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -30,
+      192,
+      52,
+      280
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-near",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      -68,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "文字のあふれ",
+     "el": "legend.sr",
+     "text": "いつもの時刻"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "input",
+     "size": "27×105",
+     "text": ""
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "input",
+     "size": "27×105",
+     "text": ""
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.setup-go",
+     "size": "29×223",
+     "text": "はじめる"
+    }
+   ],
+   "fps": 60,
+   "longtasks_ms": [
+    57,
+    88,
+    67
+   ],
+   "dom": 562,
+   "heap_mb": 48,
+   "requests": {
+    "count": 50,
+    "kb": 860
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "small 360×640",
+   "url": "http://127.0.0.1:8123/index.html?char=ch03",
+   "load_s": 0.12,
+   "shot": "small.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.stage",
+     "rect": [
+      -47,
+      0,
+      380,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-window",
+     "rect": [
+      -47,
+      0,
+      380,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-outside",
+     "rect": [
+      -47,
+      0,
+      380,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      142,
+      459,
+      380,
+      625
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-room",
+     "rect": [
+      -47,
+      0,
+      380,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -47,
+      0,
+      380,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-roomsun",
+     "rect": [
+      -47,
+      0,
+      380,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-char",
+     "rect": [
+      -47,
+      0,
+      380,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.breath",
+     "rect": [
+      -7,
+      210,
+      373,
+      523
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer",
+     "rect": [
+      -40,
+      216,
+      366,
+      514
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      -40,
+      216,
+      366,
+      514
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.with-person",
+     "rect": [
+      -7,
+      210,
+      372,
+      523
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer",
+     "rect": [
+      -39,
+      216,
+      118,
+      514
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      -39,
+      216,
+      118,
+      514
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-desk",
+     "rect": [
+      -47,
+      0,
+      380,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -47,
+      0,
+      22,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-sun",
+     "rect": [
+      -47,
+      0,
+      380,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-prop",
+     "rect": [
+      -47,
+      0,
+      380,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -27,
+      226,
+      9,
+      478
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -7,
+      239,
+      116,
+      460
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -28,
+      132,
+      9,
+      230
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -8,
+      145,
+      55,
+      213
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-near",
+     "rect": [
+      -47,
+      0,
+      380,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      -37,
+      0,
+      380,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "文字のあふれ",
+     "el": "legend.sr",
+     "text": "いつもの時刻"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "input",
+     "size": "26×100",
+     "text": ""
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "input",
+     "size": "26×100",
+     "text": ""
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.setup-go",
+     "size": "28×213",
+     "text": "はじめる"
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "landscape 844×390",
+   "url": "http://127.0.0.1:8123/index.html?char=ch03",
+   "load_s": 0.13,
+   "shot": "landscape.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.stage",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-window",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      603,
+      -16,
+      825,
+      224
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      603,
+      -16,
+      825,
+      224
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-outside",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      605,
+      -91,
+      824,
+      223
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-room",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-roomsun",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-char",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.breath",
+     "rect": [
+      276,
+      -82,
+      690,
+      419
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer",
+     "rect": [
+      285,
+      -73,
+      678,
+      462
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      285,
+      -73,
+      678,
+      462
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.with-person",
+     "rect": [
+      276,
+      -80,
+      690,
+      419
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer",
+     "rect": [
+      285,
+      254,
+      678,
+      461
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      285,
+      254,
+      678,
+      461
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-desk",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      0,
+      381,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-sun",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-prop",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      298,
+      398,
+      630,
+      445
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      315,
+      256,
+      607,
+      420
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      174,
+      398,
+      303,
+      447
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      192,
+      338,
+      280,
+      420
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-near",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      0,
+      -91,
+      844,
+      458
+     ],
+     "text": ""
+    },
+    {
+     "kind": "文字のあふれ",
+     "el": "legend.sr",
+     "text": "いつもの時刻"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "input",
+     "size": "105×27",
+     "text": ""
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "input",
+     "size": "105×27",
+     "text": ""
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.setup-go",
+     "size": "223×29",
+     "text": "はじめる"
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "ipad 820×1180",
+   "url": "http://127.0.0.1:8123/index.html?char=ch03",
+   "load_s": 0.14,
+   "shot": "ipad.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      790,
+      159,
+      1256,
+      661
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      790,
+      159,
+      1256,
+      661
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      794,
+      0,
+      1252,
+      659
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.breath",
+     "rect": [
+      105,
+      20,
+      971,
+      1071
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer",
+     "rect": [
+      123,
+      38,
+      946,
+      1161
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      123,
+      38,
+      946,
+      1161
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.with-person",
+     "rect": [
+      105,
+      23,
+      971,
+      1069
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer",
+     "rect": [
+      123,
+      725,
+      946,
+      1159
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      123,
+      725,
+      946,
+      1159
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      151,
+      1026,
+      846,
+      1126
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -110,
+      1027,
+      161,
+      1128
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -73,
+      900,
+      113,
+      1073
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      -60,
+      691,
+      147,
+      910
+     ],
+     "text": ""
+    },
+    {
+     "kind": "文字のあふれ",
+     "el": "legend.sr",
+     "text": "いつもの時刻"
+    }
+   ],
+   "fps": 60,
+   "longtasks_ms": [
+    77,
+    138
+   ],
+   "dom": 562,
+   "heap_mb": 51,
+   "requests": {
+    "count": 50,
+    "kb": 860
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "phone 390×844",
+   "url": "http://127.0.0.1:8123/index.html?check&shot=snow",
+   "load_s": 0.49,
+   "shot": "1-phone.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.stage",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-window",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      186,
+      499,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      186,
+      499,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-outside",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      174,
+      495,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      174,
+      495,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-room",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-roomsun",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-char",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.breath",
+     "rect": [
+      23,
+      297,
+      446,
+      670
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      23,
+      297,
+      446,
+      670
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.with-person",
+     "rect": [
+      24,
+      297,
+      445,
+      670
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-desk",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -81,
+      0,
+      24,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-sun",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-prop",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -22,
+      652,
+      22,
+      782
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-near",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      -68,
+      165,
+      481,
+      844
+     ],
+     "text": ""
+    }
+   ],
+   "fps": 60,
+   "longtasks_ms": [
+    155
+   ],
+   "dom": 545,
+   "heap_mb": 54,
+   "requests": {
+    "count": 57,
+    "kb": 1761
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "small 360×640",
+   "url": "http://127.0.0.1:8123/index.html?check&shot=snow",
+   "load_s": 0.37,
+   "shot": "1-small.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.stage",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-window",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      164,
+      378,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      164,
+      378,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-outside",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      155,
+      375,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      155,
+      375,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-room",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-roomsun",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-char",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-desk",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -38,
+      0,
+      41,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-sun",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-prop",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-near",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      -28,
+      125,
+      388,
+      640
+     ],
+     "text": ""
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "landscape 844×390",
+   "url": "http://127.0.0.1:8123/index.html?check&shot=snow",
+   "load_s": 0.24,
+   "shot": "1-landscape.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.stage",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-window",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      499,
+      -91,
+      844,
+      204
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      499,
+      -91,
+      844,
+      204
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-outside",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      495,
+      -91,
+      844,
+      216
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      495,
+      -91,
+      844,
+      216
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-room",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-roomsun",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-char",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.breath",
+     "rect": [
+      297,
+      -56,
+      670,
+      367
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      297,
+      -56,
+      670,
+      367
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.with-person",
+     "rect": [
+      297,
+      -55,
+      670,
+      366
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-desk",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      0,
+      366,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-sun",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-prop",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      652,
+      368,
+      782,
+      412
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-near",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      165,
+      -91,
+      844,
+      458
+     ],
+     "text": ""
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "ipad 820×1180",
+   "url": "http://127.0.0.1:8123/index.html?check&shot=snow",
+   "load_s": 0.35,
+   "shot": "1-ipad.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      571,
+      0,
+      1295,
+      620
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      571,
+      0,
+      1295,
+      620
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      562,
+      0,
+      1295,
+      645
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      562,
+      0,
+      1295,
+      645
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.with-person",
+     "rect": [
+      833,
+      534,
+      967,
+      923
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.breath",
+     "rect": [
+      147,
+      73,
+      930,
+      962
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      147,
+      73,
+      930,
+      962
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.with-person",
+     "rect": [
+      147,
+      76,
+      930,
+      960
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer",
+     "rect": [
+      147,
+      627,
+      930,
+      960
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      147,
+      627,
+      930,
+      960
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      892,
+      962,
+      1164,
+      1055
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      926,
+      826,
+      1121,
+      1005
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      903,
+      645,
+      1111,
+      864
+     ],
+     "text": ""
+    }
+   ],
+   "fps": 60,
+   "longtasks_ms": [
+    125,
+    111,
+    54
+   ],
+   "dom": 545,
+   "heap_mb": 54,
+   "requests": {
+    "count": 57,
+    "kb": 1761
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "phone 390×844",
+   "url": "http://127.0.0.1:8123/index.html?check&shot=night",
+   "load_s": 0.42,
+   "shot": "2-phone.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.stage",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-window",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      186,
+      499,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      186,
+      499,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-outside",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      174,
+      495,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      174,
+      495,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-room",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-roomsun",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-char",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.breath",
+     "rect": [
+      23,
+      297,
+      446,
+      670
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      23,
+      297,
+      446,
+      670
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.with-person",
+     "rect": [
+      24,
+      297,
+      445,
+      670
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-desk",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -81,
+      0,
+      24,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-sun",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-prop",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -22,
+      652,
+      22,
+      782
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-near",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      -68,
+      165,
+      481,
+      844
+     ],
+     "text": ""
+    }
+   ],
+   "fps": 61,
+   "longtasks_ms": [
+    55,
+    98,
+    103,
+    117,
+    53
+   ],
+   "dom": 545,
+   "heap_mb": 65,
+   "requests": {
+    "count": 60,
+    "kb": 1976
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "small 360×640",
+   "url": "http://127.0.0.1:8123/index.html?check&shot=night",
+   "load_s": 0.45,
+   "shot": "2-small.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.stage",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-window",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      164,
+      378,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      164,
+      378,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-outside",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      155,
+      375,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      155,
+      375,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-room",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-roomsun",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-char",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-desk",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -38,
+      0,
+      41,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-sun",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-prop",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-near",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      -28,
+      125,
+      388,
+      640
+     ],
+     "text": ""
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "landscape 844×390",
+   "url": "http://127.0.0.1:8123/index.html?check&shot=night",
+   "load_s": 0.45,
+   "shot": "2-landscape.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.stage",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-window",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      499,
+      -91,
+      844,
+      204
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      499,
+      -91,
+      844,
+      204
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-outside",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      495,
+      -91,
+      844,
+      216
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      495,
+      -91,
+      844,
+      216
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-room",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-roomsun",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-char",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.breath",
+     "rect": [
+      297,
+      -56,
+      670,
+      367
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      297,
+      -56,
+      670,
+      367
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.with-person",
+     "rect": [
+      297,
+      -55,
+      670,
+      366
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-desk",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      0,
+      366,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-sun",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-prop",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      652,
+      368,
+      782,
+      412
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-near",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      165,
+      -91,
+      844,
+      458
+     ],
+     "text": ""
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "ipad 820×1180",
+   "url": "http://127.0.0.1:8123/index.html?check&shot=night",
+   "load_s": 0.27,
+   "shot": "2-ipad.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      571,
+      0,
+      1295,
+      620
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      571,
+      0,
+      1295,
+      620
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      562,
+      0,
+      1295,
+      645
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      562,
+      0,
+      1295,
+      645
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.with-person",
+     "rect": [
+      833,
+      534,
+      967,
+      923
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.breath",
+     "rect": [
+      147,
+      73,
+      930,
+      962
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      147,
+      73,
+      930,
+      962
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.with-person",
+     "rect": [
+      147,
+      76,
+      930,
+      960
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer",
+     "rect": [
+      147,
+      627,
+      930,
+      960
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      147,
+      627,
+      930,
+      960
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      892,
+      962,
+      1164,
+      1055
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      926,
+      826,
+      1121,
+      1005
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      903,
+      645,
+      1111,
+      864
+     ],
+     "text": ""
+    }
+   ],
+   "fps": 60,
+   "longtasks_ms": [
+    55,
+    73,
+    174,
+    81,
+    72
+   ],
+   "dom": 545,
+   "heap_mb": 65,
+   "requests": {
+    "count": 60,
+    "kb": 1976
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "phone 390×844",
+   "url": "http://127.0.0.1:8123/index.html?check&shot=desk",
+   "load_s": 0.27,
+   "shot": "3-phone.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.stage",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-window",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      186,
+      499,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      186,
+      499,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-outside",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      174,
+      495,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      174,
+      495,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-room",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-roomsun",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-char",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.breath",
+     "rect": [
+      23,
+      297,
+      446,
+      670
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      23,
+      297,
+      446,
+      670
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.with-person",
+     "rect": [
+      24,
+      297,
+      445,
+      670
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-desk",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -81,
+      0,
+      24,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-sun",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-prop",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -22,
+      652,
+      22,
+      782
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-near",
+     "rect": [
+      -81,
+      0,
+      481,
+      844
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      -68,
+      165,
+      481,
+      844
+     ],
+     "text": ""
+    }
+   ],
+   "fps": 60,
+   "longtasks_ms": [
+    71,
+    174,
+    59
+   ],
+   "dom": 545,
+   "heap_mb": 61,
+   "requests": {
+    "count": 60,
+    "kb": 1976
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "small 360×640",
+   "url": "http://127.0.0.1:8123/index.html?check&shot=desk",
+   "load_s": 0.21,
+   "shot": "3-small.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.stage",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-window",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      164,
+      378,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      164,
+      378,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-outside",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      155,
+      375,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      155,
+      375,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-room",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-roomsun",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-char",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-desk",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      -38,
+      0,
+      41,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-sun",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-prop",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-near",
+     "rect": [
+      -38,
+      0,
+      388,
+      640
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      -28,
+      125,
+      388,
+      640
+     ],
+     "text": ""
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "landscape 844×390",
+   "url": "http://127.0.0.1:8123/index.html?check&shot=desk",
+   "load_s": 0.48,
+   "shot": "3-landscape.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.stage",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-window",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      499,
+      -91,
+      844,
+      204
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      499,
+      -91,
+      844,
+      204
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-outside",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      495,
+      -91,
+      844,
+      216
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      495,
+      -91,
+      844,
+      216
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-room",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-roomsun",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-char",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.breath",
+     "rect": [
+      297,
+      -56,
+      670,
+      367
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      297,
+      -56,
+      670,
+      367
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.with-person",
+     "rect": [
+      297,
+      -55,
+      670,
+      366
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-desk",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      0,
+      366,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-sun",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-prop",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      652,
+      368,
+      782,
+      412
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.slot.slot-near",
+     "rect": [
+      0,
+      -91,
+      844,
+      471
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      165,
+      -91,
+      844,
+      458
+     ],
+     "text": ""
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "ipad 820×1180",
+   "url": "http://127.0.0.1:8123/index.html?check&shot=desk",
+   "load_s": 0.3,
+   "shot": "3-ipad.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      571,
+      0,
+      1295,
+      620
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      571,
+      0,
+      1295,
+      620
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      562,
+      0,
+      1295,
+      645
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      562,
+      0,
+      1295,
+      645
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.with-person",
+     "rect": [
+      833,
+      534,
+      967,
+      923
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.breath",
+     "rect": [
+      147,
+      73,
+      930,
+      962
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      147,
+      73,
+      930,
+      962
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer.with-person",
+     "rect": [
+      147,
+      76,
+      930,
+      960
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.layer",
+     "rect": [
+      147,
+      627,
+      930,
+      960
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer.fill",
+     "rect": [
+      147,
+      627,
+      930,
+      960
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      892,
+      962,
+      1164,
+      1055
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.layer",
+     "rect": [
+      926,
+      826,
+      1121,
+      1005
+     ],
+     "text": ""
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "canvas.fx",
+     "rect": [
+      903,
+      645,
+      1111,
+      864
+     ],
+     "text": ""
+    }
+   ],
+   "fps": 60,
+   "longtasks_ms": [
+    55,
+    78,
+    183,
+    56
+   ],
+   "dom": 545,
+   "heap_mb": 61,
+   "requests": {
+    "count": 60,
+    "kb": 1976
+   },
+   "errors": [],
+   "blocked": []
+  }
+ ],
+ "renda": [
+  {
+   "url": "http://127.0.0.1:8123/index.html?char=ch03",
+   "rounds": [
+    {
+     "round": 1,
+     "tapped": [
+      "はじめる",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%",
+      "canvas 20%,25%",
+      "canvas 20%,50%"
+     ]
+    },
+    {
+     "round": 2,
+     "tapped": [
+      "音",
+      "環境音",
+      "全画面",
+      "置き時計",
+      "時刻をつける",
+      "足す",
+      "ホーム",
+      "タイマー",
+      "今日のこと",
+      "暮らし",
+      "設定",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%",
+      "canvas 20%,25%"
+     ]
+    },
+    {
+     "round": 3,
+     "tapped": [
+      "音",
+      "環境音",
+      "全画面",
+      "置き時計",
+      "たくさん",
+      "ふつう",
+      "控えめ",
+      "話さない",
+      "−",
+      "＋",
+      "−",
+      "＋",
+      "−",
+      "＋",
+      "ホーム",
+      "タイマー",
+      "今日のこと",
+      "暮らし",
+      "設定",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%",
+      "canvas 20%,25%",
+      "canvas 20%,50%"
+     ]
+    }
+   ],
+   "shots": [],
+   "errors": [],
+   "fps_after": 60,
+   "frozen": false,
+   "shot_end": "renda-end.png",
+   "save": {
+    "keys": [
+     "otomo.bond.v1.ch03",
+     "otomo.life.v1",
+     "otomo.memory.v1.ch03",
+     "otomo.pomo.v1",
+     "otomo.seen.v1",
+     "otomo.settings.v1"
+    ],
+    "bad_json": [],
+    "odd": [],
+    "changed": [
+     [
+      "otomo.bond.v1.ch03.value",
+      null,
+      2
+     ],
+     [
+      "otomo.bond.v1.ch03.got.open",
+      null,
+      2
+     ],
+     [
+      "otomo.bond.v1.ch03.min",
+      null,
+      0
+     ],
+     [
+      "otomo.life.v1.off_days[0]",
+      null,
+      0
+     ],
+     [
+      "otomo.life.v1.off_days[1]",
+      null,
+      6
+     ],
+     [
+      "otomo.pomo.v1.cfg.focus",
+      null,
+      25
+     ],
+     [
+      "otomo.pomo.v1.cfg.short",
+      null,
+      5
+     ],
+     [
+      "otomo.pomo.v1.cfg.long",
+      null,
+      15
+     ],
+     [
+      "otomo.pomo.v1.cfg.every",
+      null,
+      4
+     ],
+     [
+      "otomo.settings.v1.vol.bgm",
+      null,
+      0.6
+     ],
+     [
+      "otomo.settings.v1.vol.amb",
+      null,
+      0.5
+     ],
+     [
+      "otomo.settings.v1.vol.life",
+      null,
+      0.7
+     ],
+     [
+      "otomo.seen.v1",
+      null,
+      1797136128612
+     ]
+    ]
+   },
+   "reload": {
+    "shot": "reload.png",
+    "new_errors": [],
+    "same_keys": true
+   }
+  },
+  {
+   "url": "http://127.0.0.1:8123/index.html?check&shot=snow",
+   "rounds": [
+    {
+     "round": 1,
+     "tapped": [
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%"
+     ]
+    },
+    {
+     "round": 2,
+     "tapped": [
+      "音",
+      "環境音",
+      "全画面",
+      "置き時計",
+      "時刻をつける",
+      "足す",
+      "ホーム",
+      "タイマー",
+      "今日のこと",
+      "暮らし",
+      "設定",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%",
+      "canvas 20%,25%"
+     ]
+    },
+    {
+     "round": 3,
+     "tapped": [
+      "音",
+      "環境音",
+      "全画面",
+      "置き時計",
+      "たくさん",
+      "ふつう",
+      "控えめ",
+      "話さない",
+      "−",
+      "＋",
+      "−",
+      "＋",
+      "−",
+      "＋",
+      "ホーム",
+      "タイマー",
+      "今日のこと",
+      "暮らし",
+      "設定",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%",
+      "canvas 20%,25%",
+      "canvas 20%,50%"
+     ]
+    }
+   ],
+   "shots": [],
+   "errors": [],
+   "fps_after": 60,
+   "frozen": false,
+   "shot_end": "1-renda-end.png",
+   "save": {
+    "keys": [
+     "otomo.pomo.v1",
+     "otomo.seen.v1",
+     "otomo.settings.v1"
+    ],
+    "bad_json": [],
+    "odd": [],
+    "changed": [
+     [
+      "otomo.pomo.v1.cfg.focus",
+      null,
+      25
+     ],
+     [
+      "otomo.pomo.v1.cfg.short",
+      null,
+      5
+     ],
+     [
+      "otomo.pomo.v1.cfg.long",
+      null,
+      15
+     ],
+     [
+      "otomo.pomo.v1.cfg.every",
+      null,
+      4
+     ],
+     [
+      "otomo.seen.v1",
+      null,
+      1797136244506
+     ],
+     [
+      "otomo.settings.v1.vol.bgm",
+      null,
+      0.6
+     ],
+     [
+      "otomo.settings.v1.vol.amb",
+      null,
+      0.5
+     ],
+     [
+      "otomo.settings.v1.vol.life",
+      null,
+      0.7
+     ]
+    ]
+   },
+   "reload": {
+    "shot": "1-reload.png",
+    "new_errors": [],
+    "same_keys": true
+   }
+  }
+ ],
+ "cmds": [
+  {
+   "cmd": "node tools/build.mjs",
+   "code": 0,
+   "sec": 2,
+   "tail": "index.html 280KB ・ assets 477 ファイル 23530KB",
+   "png": []
+  }
+ ],
+ "commit": "8ae410c"
+}
