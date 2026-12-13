@@ -1,0 +1,25 @@
+From 28e22ff883a113f6507b3e88cb5abe011ed6ec79 Mon Sep 17 00:00:00 2001
+From: Codex <codex@openai.com>
+Date: Sun, 13 Dec 2026 01:49:13 +0000
+Subject: [PATCH] =?UTF-8?q?=E7=9B=B4=E3=81=97=EF=BC=9AREADME.md=20?=
+ =?UTF-8?q?=E3=81=AB=E7=A9=BA=E3=81=AE=E8=A1=8C=E3=82=921=E3=81=A4?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ README.md | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/README.md b/README.md
+index c2b3aeb..517e187 100644
+--- a/README.md
++++ b/README.md
+@@ -41,3 +41,4 @@
+ | 工房の絵（`skins/kobo/`。あそびトークと iOS アプリ） | Canva の AI で作った絵（作者のもの） | — |
+ 
+ ゲーム内の「クレジット」画面にも同じ内容を載せています。
++
+-- 
+2.43.0
+
