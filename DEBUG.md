@@ -13,9 +13,9 @@
   - **重さ・軽くできる所**：ファイルの大きさ（index.html・assets・base64 の絵）・起動の時間・こま数（fps）・毎こまの重い処理（毎こま作る物・getImageData・shadowBlur・filter や backdrop-filter のぼかし・見えない物を visibility:hidden で動かしつづける所など）・使っていない絵や音・大きすぎる絵
 
 ## 手順
-1. 送れるか先に確かめる。このリポジトリで、ブランチ report/debug-<issue の番号> を作って送る。失敗したら調べずに、エラーの1行目だけ報告して止まる
+1. 送れるか先に確かめる。このリポジトリのブランチ report/debug-<issue の番号> は、動かし係（下）が先に作っていることが多い。あれば取ってきてその上に足し、なければ作る。送れなかったら調べずに、エラーの1行目だけ報告して止まる
 ```
-git checkout -b report/debug-<issue の番号>
+git fetch origin report/debug-<issue の番号> && git checkout -b report/debug-<issue の番号> FETCH_HEAD || git checkout -b report/debug-<issue の番号>
 git push "https://x-access-token:${GH_TOKEN}@github.com/juice0402/art-irai.git" HEAD:refs/heads/report/debug-<issue の番号>
 ```
 2. ゲームを取ってくる（このリポジトリの外のフォルダに。ゲームのリポジトリは公開なのでカギは要らない）
@@ -24,6 +24,7 @@ git clone --depth 50 https://github.com/juice0402/<リポジトリ>.git /tmp/gam
 ```
 3. ゲームの AGENTS.md・CLAUDE.md・docs/MAP.md があれば先に読む。地図 → 検索（grep -n）→ 見つかった所の前後だけ読む。base64 の行（data:image・data:audio）・ビルドで作ったファイル・dist・ロックファイルは中身を読まない（大きさと数だけ数える）
 4. 調べる
+   - **動かし係の結果を先に読む**：`debug/<記号>/<issue の番号>/dynamic.md`（GitHub Actions の「デバッグの動かし係」が、issue が立ったときに本物のブラウザで動かした結果。4つの画面の大きさのスクショ・見た目の気になる所・起動の時間・fps・長い処理・連打のときのエラーと固まり・セーブの数字の前とあと・開きなおし・外のファイルの読みこみ・ゲームの道具のコマンドの出力）。スクショは見られるなら見る。結果の1つずつをコードで確かめて、原因の場所と直し方の案にする（動かし係の fps と時間は Actions のソフト描画なので、実機より遅い。くらべる目安として書く）。issue に「動かし係：」のコメントがなく、結果もないときは、コードだけで進めて「動かし係の結果なし」と書く
    - テスト・ビルドがあれば動かす（package.json の test・build。issue の「確かめ方」があればそれ）
    - 画面を撮れる道具（playwright・chromium など）が作業場にあれば、index.html を開いて撮る。大きさは スマホ縦 390×844・小さいスマホ 360×640・スマホ横 844×390・iPad 820×1180。撮った絵は自分で見て、見た目のズレをさがす。こま数と起動の時間もはかる（10秒の requestAnimationFrame の数など）。道具がなければ入れようとしない（ネットは github.com だけ）。そのときはコードと CSS から見つけ、「画面は撮れなかった」と書く
    - 連打は、画面を動かせる道具があれば、押せる所（button・a・canvas のタップ）を1つずつ、1秒に10回・2本の指・切りかえの途中で押し、そのあいだのエラー（console・pageerror）と、セーブ（localStorage）の数字の前とあとをくらべる。道具がなければ、コードから見つける：押したあとに止める印（処理中・ボタンの disabled）がない所・同じ addEventListener を何度も足す所・setTimeout や Promise がかさなる所・お金やごほうびを足す所に「1回だけ」の守りがない所
