@@ -1,0 +1,66 @@
+name: デバッグの動かし係
+# 題が【デバッグ】の issue が立ったら（持ち主が立てた issue だけ）、ゲームを本物のブラウザで動かして、
+# 結果を枝 report/debug-<番号> の debug/<記号>/<番号>/ に置き、issue に知らせる（scripts/debug_run.py・DEBUG.md）。
+# Codex の作業場では画面を動かせないので、その代わり。Claude も Codex も使わない
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: 'issue の番号（本文を直したあとに動かし直すとき）'
+        required: true
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: debug-run-${{ github.event.issue.number || inputs.issue }}
+  cancel-in-progress: false
+
+jobs:
+  run:
+    if: github.event_name == 'workflow_dispatch' || (startsWith(github.event.issue.title, '【デバッグ】') && github.event.issue.author_association == 'OWNER')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ISSUE: ${{ github.event.issue.number || inputs.issue }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 道具を入れる（playwright・chromium・Pillow）
+        run: |
+          pip install -q playwright==1.49.1 pillow
+          python -m playwright install --with-deps chromium
+      - name: 動かす
+        run: python3 scripts/debug_run.py
+      - name: 結果を枝に置いて知らせる
+        if: always()
+        run: |
+          set -e
+          log="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          if [ ! -f /tmp/debug-summary.txt ]; then
+            gh api "repos/${{ github.repository }}/issues/$ISSUE/comments" -f body="動かし係：とちゅうで止まった（ログ $log）。Codex はコードを読むだけで進めてよい" >/dev/null
+            exit 0
+          fi
+          sum=$(sed -n 1p /tmp/debug-summary.txt)
+          dir=$(sed -n 2p /tmp/debug-summary.txt)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          b="report/debug-$ISSUE"
+          if git ls-remote --exit-code --heads origin "$b" >/dev/null; then
+            git stash -u -q
+            git fetch -q origin "$b"
+            git checkout -q -B "$b" FETCH_HEAD
+            git stash pop -q
+          else
+            git checkout -q -b "$b"
+          fi
+          git add "$dir"
+          git commit -q -m "動かした結果（#$ISSUE・動かし係）"
+          git push -q origin "$b"
+          gh api "repos/${{ github.repository }}/issues/$ISSUE/comments" -f body="動かし係：$sum。結果は枝 $b の $dir/dynamic.md（スクショも同じ所）。このあとで @codex を呼んでね（ログ $log）" >/dev/null
