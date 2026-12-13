@@ -1,0 +1,796 @@
+{
+ "info": {
+  "repo": "penguin-island",
+  "kigou": "voxel",
+  "branch": "claude/codex-815",
+  "want": [
+   "見た目",
+   "連打",
+   "重さ"
+  ],
+  "opens": [
+   "index.html?scene=village&dev=1",
+   "index.html?scene=build&dev=1",
+   "index.html?scene=yukimatsuri&dev=1",
+   "index.html?scene=meisho&dev=1"
+  ],
+  "cmds": [
+   "python3 tools/perf.py village yukimatsuri meisho",
+   "python3 tools/monkey.py 30 --scene village",
+   "python3 tools/monkey.py 30 --scene buildf",
+   "python3 tools/savecheck.py yukimatsuri"
+  ]
+ },
+ "files": {
+  "files": 109,
+  "total_kb": 1815,
+  "index_kb": 5,
+  "base64": 0,
+  "biggest": [
+   [
+    "assets/three.c10ae547.js",
+    532
+   ],
+   [
+    "assets/snd/day.1f5d3f04.mp3",
+    300
+   ],
+   [
+    "assets/snd/night.8ddf2744.mp3",
+    268
+   ],
+   [
+    "lab/penguin-lab.html",
+    55
+   ],
+   [
+    "docs/MAP.md",
+    37
+   ]
+  ]
+ },
+ "views": [
+  {
+   "view": "phone 390×844",
+   "url": "http://127.0.0.1:8123/index.html?scene=village&dev=1",
+   "load_s": 0.32,
+   "shot": "phone.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#tuneBtn.glass",
+     "size": "50×30",
+     "text": "調整"
+    }
+   ],
+   "fps": 6,
+   "longtasks_ms": [
+    81,
+    76,
+    386,
+    143,
+    136,
+    134,
+    132,
+    134,
+    130,
+    151,
+    186,
+    165,
+    156,
+    160,
+    172,
+    160,
+    160,
+    162,
+    175,
+    170
+   ],
+   "dom": 419,
+   "heap_mb": 11,
+   "requests": {
+    "count": 78,
+    "kb": 1011
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "small 360×640",
+   "url": "http://127.0.0.1:8123/index.html?scene=village&dev=1",
+   "load_s": 0.25,
+   "shot": "small.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#tuneBtn.glass",
+     "size": "50×30",
+     "text": "調整"
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "landscape 844×390",
+   "url": "http://127.0.0.1:8123/index.html?scene=village&dev=1",
+   "load_s": 0.24,
+   "shot": "landscape.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#tuneBtn.glass",
+     "size": "50×30",
+     "text": "調整"
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "ipad 820×1180",
+   "url": "http://127.0.0.1:8123/index.html?scene=village&dev=1",
+   "load_s": 0.29,
+   "shot": "ipad.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#tuneBtn.glass",
+     "size": "50×30",
+     "text": "調整"
+    }
+   ],
+   "fps": 4,
+   "longtasks_ms": [
+    60,
+    563,
+    383,
+    356,
+    340,
+    317,
+    306,
+    301,
+    313,
+    305,
+    320,
+    307,
+    323,
+    304,
+    309,
+    317,
+    339,
+    310,
+    312,
+    305
+   ],
+   "dom": 417,
+   "heap_mb": 10,
+   "requests": {
+    "count": 78,
+    "kb": 1011
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "phone 390×844",
+   "url": "http://127.0.0.1:8123/index.html?scene=build&dev=1",
+   "load_s": 0.25,
+   "shot": "1-phone.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#tuneBtn.glass",
+     "size": "50×30",
+     "text": "調整"
+    }
+   ],
+   "fps": 9,
+   "longtasks_ms": [
+    72,
+    427,
+    205,
+    153,
+    140,
+    141,
+    132,
+    127,
+    128,
+    126,
+    129,
+    120,
+    121,
+    123,
+    120,
+    122,
+    120,
+    126,
+    126,
+    128
+   ],
+   "dom": 467,
+   "heap_mb": 11,
+   "requests": {
+    "count": 78,
+    "kb": 1011
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "small 360×640",
+   "url": "http://127.0.0.1:8123/index.html?scene=build&dev=1",
+   "load_s": 0.27,
+   "shot": "1-small.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#tuneBtn.glass",
+     "size": "50×30",
+     "text": "調整"
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "landscape 844×390",
+   "url": "http://127.0.0.1:8123/index.html?scene=build&dev=1",
+   "load_s": 0.28,
+   "shot": "1-landscape.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#tuneBtn.glass",
+     "size": "50×30",
+     "text": "調整"
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "ipad 820×1180",
+   "url": "http://127.0.0.1:8123/index.html?scene=build&dev=1",
+   "load_s": 0.25,
+   "shot": "1-ipad.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#tuneBtn.glass",
+     "size": "50×30",
+     "text": "調整"
+    }
+   ],
+   "fps": 3,
+   "longtasks_ms": [
+    71,
+    629,
+    389,
+    371,
+    353,
+    325,
+    310,
+    312,
+    311,
+    335,
+    320,
+    334,
+    311,
+    318,
+    314,
+    341,
+    318,
+    321,
+    313,
+    334
+   ],
+   "dom": 467,
+   "heap_mb": 11,
+   "requests": {
+    "count": 78,
+    "kb": 1011
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "phone 390×844",
+   "url": "http://127.0.0.1:8123/index.html?scene=yukimatsuri&dev=1",
+   "load_s": 0.31,
+   "shot": "2-phone.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#tuneBtn.glass",
+     "size": "50×30",
+     "text": "調整"
+    }
+   ],
+   "fps": 10,
+   "longtasks_ms": [
+    80,
+    347,
+    200,
+    127,
+    136,
+    115,
+    117,
+    122,
+    112,
+    118,
+    118,
+    109,
+    111,
+    111,
+    109,
+    107,
+    112,
+    107,
+    107,
+    114
+   ],
+   "dom": 408,
+   "heap_mb": 12,
+   "requests": {
+    "count": 78,
+    "kb": 1011
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "small 360×640",
+   "url": "http://127.0.0.1:8123/index.html?scene=yukimatsuri&dev=1",
+   "load_s": 0.26,
+   "shot": "2-small.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#tuneBtn.glass",
+     "size": "50×30",
+     "text": "調整"
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "landscape 844×390",
+   "url": "http://127.0.0.1:8123/index.html?scene=yukimatsuri&dev=1",
+   "load_s": 0.26,
+   "shot": "2-landscape.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#tuneBtn.glass",
+     "size": "50×30",
+     "text": "調整"
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "ipad 820×1180",
+   "url": "http://127.0.0.1:8123/index.html?scene=yukimatsuri&dev=1",
+   "load_s": 0.27,
+   "shot": "2-ipad.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.fl",
+     "rect": [
+      -183,
+      379,
+      -132,
+      391
+     ],
+     "text": "モチの おうち"
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.fl",
+     "rect": [
+      -126,
+      379,
+      -75,
+      391
+     ],
+     "text": "ユキの おうち"
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.fl",
+     "rect": [
+      -70,
+      379,
+      -19,
+      391
+     ],
+     "text": "ハクの おうち"
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "div.fl",
+     "rect": [
+      -20,
+      379,
+      31,
+      391
+     ],
+     "text": "ルルの おうち"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button#tuneBtn.glass",
+     "size": "50×30",
+     "text": "調整"
+    }
+   ],
+   "fps": 5,
+   "longtasks_ms": [
+    75,
+    454,
+    331,
+    248,
+    287,
+    242,
+    222,
+    209,
+    210,
+    209,
+    212,
+    211,
+    238,
+    220,
+    215,
+    240,
+    220,
+    212,
+    213,
+    244
+   ],
+   "dom": 408,
+   "heap_mb": 17,
+   "requests": {
+    "count": 78,
+    "kb": 1011
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "phone 390×844",
+   "url": "http://127.0.0.1:8123/index.html?scene=meisho&dev=1",
+   "load_s": 0.29,
+   "shot": "3-phone.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#tuneBtn.glass",
+     "size": "50×30",
+     "text": "調整"
+    }
+   ],
+   "fps": 10,
+   "longtasks_ms": [
+    100,
+    401,
+    208,
+    130,
+    130,
+    121,
+    110,
+    110,
+    107,
+    112,
+    114,
+    104,
+    103,
+    103,
+    100,
+    103,
+    99,
+    100,
+    99,
+    102
+   ],
+   "dom": 408,
+   "heap_mb": 12,
+   "requests": {
+    "count": 78,
+    "kb": 1011
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "small 360×640",
+   "url": "http://127.0.0.1:8123/index.html?scene=meisho&dev=1",
+   "load_s": 0.28,
+   "shot": "3-small.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#tuneBtn.glass",
+     "size": "50×30",
+     "text": "調整"
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "landscape 844×390",
+   "url": "http://127.0.0.1:8123/index.html?scene=meisho&dev=1",
+   "load_s": 0.27,
+   "shot": "3-landscape.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#tuneBtn.glass",
+     "size": "50×30",
+     "text": "調整"
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "ipad 820×1180",
+   "url": "http://127.0.0.1:8123/index.html?scene=meisho&dev=1",
+   "load_s": 0.33,
+   "shot": "3-ipad.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#tuneBtn.glass",
+     "size": "50×30",
+     "text": "調整"
+    }
+   ],
+   "fps": 6,
+   "longtasks_ms": [
+    76,
+    525,
+    350,
+    230,
+    214,
+    196,
+    190,
+    178,
+    171,
+    187,
+    177,
+    175,
+    180,
+    196,
+    190,
+    196,
+    175,
+    180,
+    174,
+    175
+   ],
+   "dom": 408,
+   "heap_mb": 16,
+   "requests": {
+    "count": 78,
+    "kb": 1011
+   },
+   "errors": [],
+   "blocked": []
+  }
+ ],
+ "renda": [
+  {
+   "url": "http://127.0.0.1:8123/index.html?scene=village&dev=1",
+   "rounds": [
+    {
+     "round": 1,
+     "tapped": [
+      "Lv 5 5 6 3 4 0",
+      "せってい",
+      "調整",
+      "建てる NEW",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    },
+    {
+     "round": 2,
+     "tapped": [
+      "Lv 6 3 11 3 0 ",
+      "せってい",
+      "調整",
+      "くらし",
+      "工房",
+      "かざり",
+      "大工事",
+      "たき火の広場 30 20 1",
+      "移す",
+      "こわす",
+      "とじる",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    },
+    {
+     "round": 3,
+     "tapped": [
+      "Lv 6 6 15 3 0 ",
+      "せってい",
+      "調整",
+      "建てる NEW",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    }
+   ],
+   "shots": [],
+   "errors": [],
+   "fps_after": 10,
+   "frozen": false,
+   "shot_end": "renda-end.png",
+   "save": {
+    "keys": [],
+    "bad_json": [],
+    "odd": [],
+    "changed": []
+   },
+   "reload": {
+    "shot": "reload.png",
+    "new_errors": [],
+    "same_keys": true
+   }
+  },
+  {
+   "url": "http://127.0.0.1:8123/index.html?scene=build&dev=1",
+   "rounds": [
+    {
+     "round": 1,
+     "tapped": [
+      "Lv 5 5 6 3 4 0",
+      "せってい",
+      "調整",
+      "くらし",
+      "工房",
+      "かざり",
+      "大工事",
+      "イグルー 6 2人の おうち",
+      "回す",
+      "やめる",
+      "決める",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    },
+    {
+     "round": 2,
+     "tapped": [
+      "Lv 6 5 13 3 0 ",
+      "せってい",
+      "調整",
+      "建てる NEW",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    },
+    {
+     "round": 3,
+     "tapped": [
+      "Lv 6 8 18 3 1 ",
+      "せってい",
+      "調整",
+      "くらし",
+      "工房",
+      "かざり",
+      "大工事",
+      "たき火の広場 30 20 1",
+      "移す",
+      "こわす",
+      "とじる",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    }
+   ],
+   "shots": [],
+   "errors": [],
+   "fps_after": 10,
+   "frozen": false,
+   "shot_end": "1-renda-end.png",
+   "save": {
+    "keys": [],
+    "bad_json": [],
+    "odd": [],
+    "changed": []
+   },
+   "reload": {
+    "shot": "1-reload.png",
+    "new_errors": [],
+    "same_keys": true
+   }
+  }
+ ],
+ "cmds": [
+  {
+   "cmd": "python3 tools/perf.py village yukimatsuri meisho",
+   "code": 0,
+   "sec": 9,
+   "tail": "village  起動0.74秒  描く回数25  三角25960  箱19  計算0.48ms/こま  描く3ms\nyukimatsuri 起動0.38秒  描く回数40  三角63676  箱51  計算0.54ms/こま  描く5ms\nmeisho   起動0.38秒  描く回数57  三角65780  箱54  計算0.51ms/こま  描く6ms\n出口の大きさ 994KB（ほかに 音 690KB・最初の タッチの あとに 読む）\nエラーなし",
+   "png": []
+  },
+  {
+   "cmd": "python3 tools/monkey.py 30 --scene village",
+   "code": 0,
+   "sec": 43,
+   "tail": "tools/out/monkey.png 820x1180 village tap1428 btn585 drag341 pinch218 cancel102 動いている\nFailed to execute 'shaderSource' on 'WebGL2RenderingContext': parameter 1 is not of type 'WebGLShader'.",
+   "png": [
+    "cmd-tools_out_monkey.png"
+   ]
+  },
+  {
+   "cmd": "python3 tools/monkey.py 30 --scene buildf",
+   "code": 0,
+   "sec": 45,
+   "tail": "tools/out/monkey.png 820x1180 buildf tap937 btn360 drag222 pinch136 cancel68 動いている\nエラーなし",
+   "png": []
+  },
+  {
+   "cmd": "python3 tools/savecheck.py yukimatsuri",
+   "code": 0,
+   "sec": 8,
+   "tail": "tools/out/save.png yukimatsuri\n同じ\nお知らせ：おかえり！ 1日め\nlv5 なかま5 建物36 氷112 土地+249 料理4\nエラーなし",
+   "png": [
+    "cmd-tools_out_save0.png",
+    "cmd-tools_out_save1.png",
+    "cmd-tools_out_save.png"
+   ]
+  }
+ ],
+ "commit": "36805b2"
+}
