@@ -1,0 +1,299 @@
+{
+ "info": {
+  "repo": "hiragana-balance",
+  "kigou": "hiragana",
+  "branch": null,
+  "want": [
+   "見た目",
+   "連打",
+   "重さ"
+  ],
+  "opens": [],
+  "cmds": []
+ },
+ "files": {
+  "files": 57,
+  "total_kb": 14741,
+  "index_kb": 307,
+  "base64": 0,
+  "biggest": [
+   [
+    "fonts/YujiSyuku-Regular.ttf",
+    8180
+   ],
+   [
+    "docs/kobo/achievements/hiragana_plays_100.png",
+    406
+   ],
+   [
+    "docs/kobo/achievements/hiragana_score_30.png",
+    397
+   ],
+   [
+    "docs/kobo/achievements/hiragana_total_500.png",
+    389
+   ],
+   [
+    "docs/kobo/achievements/hiragana_score_20.png",
+    356
+   ]
+  ]
+ },
+ "views": [
+  {
+   "view": "phone 390×844",
+   "url": "http://127.0.0.1:8123/index.html",
+   "load_s": 0.15,
+   "shot": "phone.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#creditsBtn",
+     "size": "45×22",
+     "text": "View"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button#creditsBtn",
+     "over": "div#startOverlay.panel-overlay",
+     "text": "View"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "select#langSelect",
+     "size": "115×21",
+     "text": "English 日本語 "
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "select#langSelect",
+     "over": "div#startOverlay.panel-overlay",
+     "text": "English 日本語 "
+    }
+   ],
+   "fps": 60,
+   "longtasks_ms": [
+    72
+   ],
+   "dom": 118,
+   "heap_mb": 28,
+   "requests": {
+    "count": 1,
+    "kb": 0
+   },
+   "errors": [],
+   "blocked": [
+    "https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&display=swap"
+   ]
+  },
+  {
+   "view": "small 360×640",
+   "url": "http://127.0.0.1:8123/index.html",
+   "load_s": 0.07,
+   "shot": "small.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#creditsBtn",
+     "size": "45×22",
+     "text": "View"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button#creditsBtn",
+     "over": "div#startOverlay.panel-overlay",
+     "text": "View"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "select#langSelect",
+     "size": "115×21",
+     "text": "English 日本語 "
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "select#langSelect",
+     "over": "div#startOverlay.panel-overlay",
+     "text": "English 日本語 "
+    }
+   ],
+   "errors": [],
+   "blocked": [
+    "https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&display=swap"
+   ]
+  },
+  {
+   "view": "landscape 844×390",
+   "url": "http://127.0.0.1:8123/index.html",
+   "load_s": 0.07,
+   "shot": "landscape.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#creditsBtn",
+     "size": "45×22",
+     "text": "View"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button#creditsBtn",
+     "over": "div#startOverlay.panel-overlay",
+     "text": "View"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "select#langSelect",
+     "size": "115×21",
+     "text": "English 日本語 "
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "select#langSelect",
+     "over": "div#startOverlay.panel-overlay",
+     "text": "English 日本語 "
+    }
+   ],
+   "errors": [],
+   "blocked": [
+    "https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&display=swap"
+   ]
+  },
+  {
+   "view": "ipad 820×1180",
+   "url": "http://127.0.0.1:8123/index.html",
+   "load_s": 0.07,
+   "shot": "ipad.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button#creditsBtn",
+     "size": "45×22",
+     "text": "View"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button#creditsBtn",
+     "over": "div#startOverlay.panel-overlay",
+     "text": "View"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "select#langSelect",
+     "size": "115×21",
+     "text": "English 日本語 "
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "select#langSelect",
+     "over": "div#startOverlay.panel-overlay",
+     "text": "English 日本語 "
+    }
+   ],
+   "fps": 60,
+   "longtasks_ms": [],
+   "dom": 118,
+   "heap_mb": 28,
+   "requests": {
+    "count": 1,
+    "kb": 0
+   },
+   "errors": [],
+   "blocked": [
+    "https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&display=swap"
+   ]
+  }
+ ],
+ "renda": [
+  {
+   "url": "http://127.0.0.1:8123/index.html",
+   "rounds": [
+    {
+     "round": 1,
+     "tapped": [
+      "View",
+      "Start",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    },
+    {
+     "round": 2,
+     "tapped": [
+      "View",
+      "Play again",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    },
+    {
+     "round": 3,
+     "tapped": [
+      "View",
+      "Play again",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    }
+   ],
+   "shots": [],
+   "errors": [],
+   "fps_after": 60,
+   "frozen": false,
+   "shot_end": "renda-end.png",
+   "save": {
+    "keys": [
+     "hiraganaTowerBattle.achieve",
+     "hiraganaTowerBattle.highScore",
+     "hiraganaTowerBattle.playCount"
+    ],
+    "bad_json": [],
+    "odd": [],
+    "changed": [
+     [
+      "hiraganaTowerBattle.playCount",
+      null,
+      3
+     ],
+     [
+      "hiraganaTowerBattle.achieve.total",
+      null,
+      3
+     ],
+     [
+      "hiraganaTowerBattle.highScore",
+      null,
+      1
+     ]
+    ]
+   },
+   "reload": {
+    "shot": "reload.png",
+    "new_errors": [],
+    "same_keys": true
+   }
+  }
+ ],
+ "cmds": [],
+ "commit": "ea31347"
+}
