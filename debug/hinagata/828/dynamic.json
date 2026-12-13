@@ -1,0 +1,501 @@
+{
+ "info": {
+  "repo": "game-hinagata",
+  "kigou": "hinagata",
+  "branch": null,
+  "want": [
+   "見た目",
+   "連打",
+   "重さ"
+  ],
+  "opens": [
+   "index.html?scene=play&seed=7",
+   "index.html?scene=shop",
+   "index.html?scene=settings",
+   "index.html?scene=result"
+  ],
+  "cmds": [
+   "npm test",
+   "python3 tools/mash.py 20",
+   "python3 tools/savecheck.py",
+   "python3 tools/perf.py"
+  ]
+ },
+ "files": {
+  "files": 61,
+  "total_kb": 225,
+  "index_kb": 64,
+  "base64": 0,
+  "biggest": [
+   [
+    "index.html",
+    64
+   ],
+   [
+    "tools/build.mjs",
+    11
+   ],
+   [
+    "tools/mash.py",
+    8
+   ],
+   [
+    "tests/save.test.mjs",
+    8
+   ],
+   [
+    "src/core/sound.js",
+    8
+   ]
+  ]
+ },
+ "views": [
+  {
+   "view": "phone 390×844",
+   "url": "http://127.0.0.1:8123/index.html?scene=play&seed=7",
+   "load_s": 0.27,
+   "shot": "phone.png",
+   "layout": [],
+   "fps": 60,
+   "longtasks_ms": [
+    240
+   ],
+   "dom": 82,
+   "heap_mb": 10,
+   "requests": {
+    "count": 0,
+    "kb": 0
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "small 360×640",
+   "url": "http://127.0.0.1:8123/index.html?scene=play&seed=7",
+   "load_s": 0.1,
+   "shot": "small.png",
+   "layout": [],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "landscape 844×390",
+   "url": "http://127.0.0.1:8123/index.html?scene=play&seed=7",
+   "load_s": 0.04,
+   "shot": "landscape.png",
+   "layout": [
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.btn.small",
+     "over": "div#rotate",
+     "text": "やめる"
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "ipad 820×1180",
+   "url": "http://127.0.0.1:8123/index.html?scene=play&seed=7",
+   "load_s": 0.04,
+   "shot": "ipad.png",
+   "layout": [],
+   "fps": 60,
+   "longtasks_ms": [],
+   "dom": 82,
+   "heap_mb": 10,
+   "requests": {
+    "count": 0,
+    "kb": 0
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "phone 390×844",
+   "url": "http://127.0.0.1:8123/index.html?scene=shop",
+   "load_s": 0.03,
+   "shot": "1-phone.png",
+   "layout": [],
+   "fps": 60,
+   "longtasks_ms": [],
+   "dom": 89,
+   "heap_mb": 10,
+   "requests": {
+    "count": 0,
+    "kb": 0
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "small 360×640",
+   "url": "http://127.0.0.1:8123/index.html?scene=shop",
+   "load_s": 0.04,
+   "shot": "1-small.png",
+   "layout": [],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "landscape 844×390",
+   "url": "http://127.0.0.1:8123/index.html?scene=shop",
+   "load_s": 0.03,
+   "shot": "1-landscape.png",
+   "layout": [
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.btn.small",
+     "over": "div#rotate",
+     "text": "使っている"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.btn.small",
+     "over": "div#rotate",
+     "text": "30 コイン"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.btn.small",
+     "over": "div#rotate",
+     "text": "120 コイン"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.btn",
+     "over": "div#rotate",
+     "text": "もどる"
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "ipad 820×1180",
+   "url": "http://127.0.0.1:8123/index.html?scene=shop",
+   "load_s": 0.04,
+   "shot": "1-ipad.png",
+   "layout": [],
+   "fps": 60,
+   "longtasks_ms": [],
+   "dom": 89,
+   "heap_mb": 10,
+   "requests": {
+    "count": 0,
+    "kb": 0
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "phone 390×844",
+   "url": "http://127.0.0.1:8123/index.html?scene=settings",
+   "load_s": 0.03,
+   "shot": "2-phone.png",
+   "layout": [],
+   "fps": 60,
+   "longtasks_ms": [],
+   "dom": 80,
+   "heap_mb": 10,
+   "requests": {
+    "count": 0,
+    "kb": 0
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "small 360×640",
+   "url": "http://127.0.0.1:8123/index.html?scene=settings",
+   "load_s": 0.03,
+   "shot": "2-small.png",
+   "layout": [],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "landscape 844×390",
+   "url": "http://127.0.0.1:8123/index.html?scene=settings",
+   "load_s": 0.03,
+   "shot": "2-landscape.png",
+   "layout": [
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.btn.small",
+     "over": "div#rotate",
+     "text": "オン"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "input",
+     "over": "div#rotate",
+     "text": ""
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "input",
+     "over": "div#rotate",
+     "text": ""
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.btn.small",
+     "over": "div#rotate",
+     "text": "見る"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.btn.small",
+     "over": "div#rotate",
+     "text": "データを消す"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.btn",
+     "over": "div#rotate",
+     "text": "もどる"
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "ipad 820×1180",
+   "url": "http://127.0.0.1:8123/index.html?scene=settings",
+   "load_s": 0.03,
+   "shot": "2-ipad.png",
+   "layout": [],
+   "fps": 60,
+   "longtasks_ms": [],
+   "dom": 80,
+   "heap_mb": 10,
+   "requests": {
+    "count": 0,
+    "kb": 0
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "phone 390×844",
+   "url": "http://127.0.0.1:8123/index.html?scene=result",
+   "load_s": 0.03,
+   "shot": "3-phone.png",
+   "layout": [],
+   "fps": 60,
+   "longtasks_ms": [],
+   "dom": 80,
+   "heap_mb": 10,
+   "requests": {
+    "count": 0,
+    "kb": 0
+   },
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "small 360×640",
+   "url": "http://127.0.0.1:8123/index.html?scene=result",
+   "load_s": 0.04,
+   "shot": "3-small.png",
+   "layout": [],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "landscape 844×390",
+   "url": "http://127.0.0.1:8123/index.html?scene=result",
+   "load_s": 0.03,
+   "shot": "3-landscape.png",
+   "layout": [
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.btn.big",
+     "over": "div#rotate",
+     "text": "もう一回"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.btn",
+     "over": "div#rotate",
+     "text": "タイトル"
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "ipad 820×1180",
+   "url": "http://127.0.0.1:8123/index.html?scene=result",
+   "load_s": 0.03,
+   "shot": "3-ipad.png",
+   "layout": [],
+   "fps": 60,
+   "longtasks_ms": [],
+   "dom": 80,
+   "heap_mb": 10,
+   "requests": {
+    "count": 0,
+    "kb": 0
+   },
+   "errors": [],
+   "blocked": []
+  }
+ ],
+ "renda": [
+  {
+   "url": "http://127.0.0.1:8123/index.html?scene=play&seed=7",
+   "rounds": [
+    {
+     "round": 1,
+     "tapped": [
+      "やめる",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    },
+    {
+     "round": 2,
+     "tapped": [
+      "やめる",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    },
+    {
+     "round": 3,
+     "tapped": [
+      "やめる",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    }
+   ],
+   "shots": [],
+   "errors": [],
+   "fps_after": 60,
+   "frozen": false,
+   "shot_end": "renda-end.png",
+   "save": {
+    "keys": [],
+    "bad_json": [],
+    "odd": [],
+    "changed": []
+   },
+   "reload": {
+    "shot": "reload.png",
+    "new_errors": [],
+    "same_keys": true
+   }
+  },
+  {
+   "url": "http://127.0.0.1:8123/index.html?scene=shop",
+   "rounds": [
+    {
+     "round": 1,
+     "tapped": [
+      "30 コイン",
+      "120 コイン",
+      "もどる"
+     ]
+    },
+    {
+     "round": 2,
+     "tapped": [
+      "はじめる",
+      "お店",
+      "遊び方",
+      "設定"
+     ]
+    },
+    {
+     "round": 3,
+     "tapped": [
+      "やめる",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    }
+   ],
+   "shots": [],
+   "errors": [],
+   "fps_after": 60,
+   "frozen": false,
+   "shot_end": "1-renda-end.png",
+   "save": {
+    "keys": [],
+    "bad_json": [],
+    "odd": [],
+    "changed": []
+   },
+   "reload": {
+    "shot": "1-reload.png",
+    "new_errors": [],
+    "same_keys": true
+   }
+  }
+ ],
+ "cmds": [
+  {
+   "cmd": "npm test",
+   "code": 0,
+   "sec": 6,
+   "tail": "✔ resetAll で .broken と前の版も消して opt は残す (0.196607ms)\n✔ markDirty を何回呼んでも1秒の中に書くのは1回 (1050.260278ms)\n✔ int に NaN・Infinity・字を入れたら既定の値になる (1.602331ms)\n✔ int に範囲の外と小数を入れたら範囲内の整数になる (0.19244ms)\n✔ num に NaN・Infinity・字を入れたら既定の値になる (0.246502ms)\n✔ num に範囲の外と小数を入れたら範囲内の数になる (0.15869ms)\n✔ bool に真偽値でない物を入れたら既定の値になる (0.212541ms)\n✔ str に長い字を入れたら決めた長さで切る (0.175245ms)\n✔ str に choices にない字を入れたら既定の値になる (0.109366ms)\n✔ list に長い並びを入れたら頭から決めた数だけ残す (0.795281ms)\n✔ list の中にこわれた値を入れたら中の形でそろえる (0.193432ms)\n✔ map に多く入れたら新しい方を残す (0.39081ms)\n✔ map に使えない名前を入れたら残さない (0.196307ms)\n✔ 入れ子にこわれた値を入れたら奥の形までそろえる (0.123427ms)\n✔ fresh を呼んだら既定の値だけの新しい物を返す (0.207073ms)\n03:50:35 error 買う：x（お金はもどした）\n03:50:35 error ごほうび run-2：x\n03:50:35 error grant の id が使えない：aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\n03:50:35 error grant の id が使えない：bad id!\n✔ add：正の整数だけ足す（マイナス・NaN・Infinity・字は足さない・小数は切る） (1.151169ms)\n✔ add：上限をこえない (0.157147ms)\n✔ spend：足りないときは引かない・give も呼ばない (0.167443ms)\n✔ spend：give がエラーなら、引いた分をもどす (0.749422ms)\n✔ grant：同じ id は1回だけ（連打・二重の enter） (0.333584ms)\n✔ grant：fn がエラーなら印を残さない（もう一度もらえる） (0.248446ms)\n✔ add(0) を呼んだら足さない (0.13214ms)\n✔ spend(0) を呼んだら引かない (0.142976ms)\n✔ spend にマイナスや NaN を渡したら引かない (0.168014ms)\n✔ spend に give がなくてもお金を引く (0.21844ms)\n✔ grant の id が長すぎたら受けない (0.208705ms)\n✔ grant の id に使えない字があったら受けない (0.193693ms)\n✔ grant の印が500をこえたら古い方から消す (6.508291ms)\nℹ tests 78\nℹ suites 0\nℹ pass 78\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 5266.896003",
+   "png": []
+  },
+  {
+   "cmd": "python3 tools/mash.py 20",
+   "code": 0,
+   "sec": 86,
+   "tail": "820x1180 round 1 さわった btn2416 tap2310 two727 swipe811 cancel405・動いている・セーブの数 OK・もどれた\n820x1180 round 2 さわった btn2434 tap2303 two717 swipe822 cancel401・動いている・セーブの数 OK・もどれた\n390x844 round 1 さわった btn2419 tap2313 two730 swipe818 cancel404・動いている・セーブの数 OK・もどれた\n390x844 round 2 さわった btn2435 tap2307 two718 swipe823 cancel402・動いている・セーブの数 OK・もどれた\nエラーなし",
+   "png": [
+    "cmd-tools_out_mash-390x844.png",
+    "cmd-tools_out_mash-820x1180.png"
+   ]
+  },
+  {
+   "cmd": "python3 tools/savecheck.py",
+   "code": 0,
+   "sec": 13,
+   "tail": "開きなおし 同じ\n前の版 OK\nこわれたセーブ OK",
+   "png": []
+  },
+  {
+   "cmd": "python3 tools/perf.py",
+   "code": 0,
+   "sec": 17,
+   "tail": "title 起動 22ms・60fps・長い処理 0こ 最大 0ms・DOM 80\nplay 起動 19ms・60fps・長い処理 0こ 最大 0ms・DOM 82\nresult 起動 21ms・60fps・長い処理 0こ 最大 0ms・DOM 80\nshop 起動 17ms・60fps・長い処理 0こ 最大 0ms・DOM 89\nsettings 起動 21ms・60fps・長い処理 0こ 最大 0ms・DOM 80\n出口 index.html 64KB・assets 0KB\nエラーなし",
+   "png": []
+  }
+ ],
+ "commit": "be6beaf"
+}
