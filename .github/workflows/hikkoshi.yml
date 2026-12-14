@@ -1,0 +1,25 @@
+name: 引っこしの案内
+# 12/15〜 Codex への頼み（絵・デバッグ・土台）は juice0402/codex-irai（非公開）に引っこした。
+# ここで @codex と書かれたり、【デバッグ】【土台】【絵】の issue が立ったりしたら、案内のコメントを返すだけ（Claude も Codex も使わない）
+on:
+  issue_comment:
+    types: [created]
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  annai:
+    if: >-
+      (github.event_name == 'issue_comment' && contains(github.event.comment.body, '@codex') && github.event.comment.user.type != 'Bot') ||
+      (github.event_name == 'issues' && (startsWith(github.event.issue.title, '【デバッグ】') || startsWith(github.event.issue.title, '【土台】') || startsWith(github.event.issue.title, '【絵】')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/issues/$N/comments" -f body="案内：12/15 から Codex への頼み（絵・デバッグ・土台）は juice0402/codex-irai（非公開）に引っこしました。ここで @codex を呼んでも動きません。codex-irai に題「【絵】【記号】…」「【デバッグ】【記号】…」「【土台】【記号】…」の issue を立ててください（頼み方は codex-irai の README.md・決まりの本は claude/game-art-rule.md と claude/code-rules.md の E・F）。依頼書と元の絵は今までどおりここ（art-irai）の requests/・sources/ です" >/dev/null
