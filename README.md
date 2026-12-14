@@ -9,6 +9,8 @@
 - `AGENTS.md`：Codex への決まり
 
 ## 頼み方（依頼したいチャット）
+> **12/15〜 Codex に描いてもらう頼みは juice0402/codex-irai（非公開）に引っこした**（旧版の @codex が反応しなくなったため。GitHub Actions の係が Codex を ChatGPT のログイン〔Pro の枠〕で動かし、画像生成で描く）。依頼書と元の絵は今までどおりここに置く（下の1〜4）。5・6 の @codex は使わず、codex-irai に題「【絵】【<記号>】…」の issue を立てて本文に `- 依頼書：requests/<記号>/<名前>.md`（3つまで）。絵は codex-irai の枝 art/<issue の番号> の out/<記号>/ に来る（くわしくは codex-irai の README.md「絵の頼み方」）。頼み口 #809 は使わない
+
 1. add_repo（owner juice0402・repo art-irai・access push）→ clone → ブランチ `irai/<記号>-<名前>`
 2. `requests/_hinagata.md` を `requests/<記号>/<名前>.md` に写して書く。英語の「画像への指示」に、ほかの作品の名前・キャラの名前・作家の名前・「〇〇風」・会社の名前を入れない。編集なら元の絵を `sources/<記号>/` に置く
 3. push して gh api で PR（題「依頼：<記号> <何の絵か>」）
