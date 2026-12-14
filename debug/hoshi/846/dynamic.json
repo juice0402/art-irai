@@ -1,0 +1,2568 @@
+{
+ "info": {
+  "repo": "hoshikuzu",
+  "kigou": "hoshi",
+  "branch": "codex-843",
+  "want": [
+   "見た目",
+   "連打"
+  ],
+  "opens": [
+   "index.html?era=life&menu=life",
+   "index.html?era=civ&acts=1"
+  ],
+  "cmds": []
+ },
+ "files": {
+  "files": 231,
+  "total_kb": 2732,
+  "index_kb": 29,
+  "base64": 0,
+  "biggest": [
+   [
+    "docs/MAP.md",
+    103
+   ],
+   [
+    "src/sim/world.js",
+    101
+   ],
+   [
+    "src/view/land/critters.js",
+    67
+   ],
+   [
+    "docs/concept/colony-window.webp",
+    65
+   ],
+   [
+    "assets/js-bf45234c55/sim/world.js",
+    58
+   ]
+  ]
+ },
+ "views": [
+  {
+   "view": "phone 390×844",
+   "url": "http://127.0.0.1:8123/index.html?era=life&menu=life",
+   "load_s": 0.38,
+   "shot": "phone.png",
+   "layout": [
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "引力を生む"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "引力を強める"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "降りる"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "岩"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "氷"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "岩"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "氷"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "大気"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "生命"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "文明"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "もどる"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "温める"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "冷やす"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "雨"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "育む"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "ゆらぎ"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "広げる"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "知恵"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "繁栄"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "探求"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "彗星"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "衝突"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "かたむける"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "火山"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.corner",
+     "size": "109×28",
+     "text": "写す"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.corner",
+     "over": "canvas#sky",
+     "text": "写す"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button#snd",
+     "size": "44×28",
+     "text": ""
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "input",
+     "over": "canvas#sky",
+     "text": ""
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "input",
+     "over": "canvas#sky",
+     "text": ""
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "small 360×640",
+   "url": "http://127.0.0.1:8123/index.html?era=life&menu=life",
+   "load_s": 0.31,
+   "shot": "small.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "i.spark",
+     "rect": [
+      211,
+      624,
+      432,
+      631
+     ],
+     "text": ""
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "引力を生む"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "引力を強める"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "降りる"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "岩"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "氷"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "岩"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "氷"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "大気"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "生命"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "文明"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "もどる"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "温める"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "冷やす"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "雨"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "育む"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "ゆらぎ"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "広げる"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "知恵"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "繁栄"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "探求"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "彗星"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "衝突"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "かたむける"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "火山"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.corner",
+     "size": "109×28",
+     "text": "写す"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.corner",
+     "over": "canvas#sky",
+     "text": "写す"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button#snd",
+     "size": "44×28",
+     "text": ""
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "input",
+     "over": "canvas#sky",
+     "text": ""
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "input",
+     "over": "canvas#sky",
+     "text": ""
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "landscape 844×390",
+   "url": "http://127.0.0.1:8123/index.html?era=life&menu=life",
+   "load_s": 0.36,
+   "shot": "landscape.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.ready",
+     "size": "180×30",
+     "text": "集める"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.ready",
+     "over": "div#turn",
+     "text": "集める"
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "i.spark",
+     "rect": [
+      700,
+      371,
+      916,
+      381
+     ],
+     "text": ""
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "引力を生む"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "引力を生む"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "引力を強める"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "引力を強める"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "降りる"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "降りる"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.gold",
+     "size": "180×30",
+     "text": "岩"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.gold",
+     "over": "div#turn",
+     "text": "岩"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.gold",
+     "size": "180×30",
+     "text": "氷"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.gold",
+     "over": "div#turn",
+     "text": "氷"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.gold",
+     "size": "180×30",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.gold",
+     "over": "div#turn",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.gold",
+     "size": "180×30",
+     "text": "岩"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.gold",
+     "over": "div#turn",
+     "text": "岩"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.gold",
+     "size": "180×30",
+     "text": "氷"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.gold",
+     "over": "div#turn",
+     "text": "氷"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.gold",
+     "size": "180×30",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.gold",
+     "over": "div#turn",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "大気"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "大気"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "生命"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "生命"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "文明"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "文明"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "もどる"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "もどる"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "温める"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "温める"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "冷やす"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "冷やす"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "雨"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "雨"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "育む"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "育む"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "ゆらぎ"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "ゆらぎ"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "広げる"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "広げる"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "知恵"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "知恵"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "繁栄"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "繁栄"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "探求"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "探求"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "彗星"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "彗星"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "衝突"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "衝突"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "かたむける"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "かたむける"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "火山"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "火山"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.corner",
+     "size": "103×28",
+     "text": "写す"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.corner",
+     "over": "div#turn",
+     "text": "写す"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button#snd",
+     "size": "44×28",
+     "text": ""
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button#snd",
+     "over": "div#turn",
+     "text": ""
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "input",
+     "over": "div#turn",
+     "text": ""
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "ipad 820×1180",
+   "url": "http://127.0.0.1:8123/index.html?era=life&menu=life",
+   "load_s": 0.36,
+   "shot": "ipad.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "i.spark",
+     "rect": [
+      665,
+      1159,
+      892,
+      1174
+     ],
+     "text": ""
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "引力を生む"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "引力を強める"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "降りる"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "岩"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "氷"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "岩"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "氷"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "大気"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "生命"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "文明"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "もどる"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "温める"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "冷やす"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "雨"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "育む"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "ゆらぎ"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "広げる"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "知恵"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "繁栄"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "探求"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "彗星"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "衝突"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "かたむける"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "火山"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.corner",
+     "over": "canvas#sky",
+     "text": "写す"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "input",
+     "over": "canvas#sky",
+     "text": ""
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "input",
+     "over": "canvas#sky",
+     "text": ""
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "phone 390×844",
+   "url": "http://127.0.0.1:8123/index.html?era=civ&acts=1",
+   "load_s": 0.4,
+   "shot": "1-phone.png",
+   "layout": [
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "引力を生む"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "引力を強める"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "降りる"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "岩"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "氷"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "岩"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "氷"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "大気"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "生命"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "文明"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "もどる"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "温める"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "冷やす"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "雨"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "育む"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "ゆらぎ"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "広げる"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "知恵"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "繁栄"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "探求"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "彗星"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "衝突"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "かたむける"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "火山"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.corner",
+     "size": "109×28",
+     "text": "写す"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.corner",
+     "over": "canvas#sky",
+     "text": "写す"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button#snd",
+     "size": "44×28",
+     "text": ""
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "input",
+     "over": "canvas#sky",
+     "text": ""
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "input",
+     "over": "canvas#sky",
+     "text": ""
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "small 360×640",
+   "url": "http://127.0.0.1:8123/index.html?era=civ&acts=1",
+   "load_s": 0.34,
+   "shot": "1-small.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "i.spark",
+     "rect": [
+      211,
+      624,
+      432,
+      631
+     ],
+     "text": ""
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "引力を生む"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "引力を強める"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "降りる"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "岩"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "氷"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "岩"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "氷"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "大気"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "生命"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "文明"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "もどる"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "温める"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "冷やす"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "雨"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "育む"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "ゆらぎ"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "広げる"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "知恵"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "繁栄"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "探求"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "彗星"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "衝突"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "かたむける"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "火山"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.corner",
+     "size": "109×28",
+     "text": "写す"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.corner",
+     "over": "canvas#sky",
+     "text": "写す"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button#snd",
+     "size": "44×28",
+     "text": ""
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "input",
+     "over": "canvas#sky",
+     "text": ""
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "input",
+     "over": "canvas#sky",
+     "text": ""
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "landscape 844×390",
+   "url": "http://127.0.0.1:8123/index.html?era=civ&acts=1",
+   "load_s": 0.35,
+   "shot": "1-landscape.png",
+   "layout": [
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.ready",
+     "size": "180×30",
+     "text": "集める"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.ready",
+     "over": "div#turn",
+     "text": "集める"
+    },
+    {
+     "kind": "画面の外にかかる",
+     "el": "i.spark",
+     "rect": [
+      700,
+      371,
+      916,
+      381
+     ],
+     "text": ""
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "引力を生む"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "引力を生む"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "引力を強める"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "引力を強める"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "降りる"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "降りる"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.gold",
+     "size": "180×30",
+     "text": "岩"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.gold",
+     "over": "div#turn",
+     "text": "岩"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.gold",
+     "size": "180×30",
+     "text": "氷"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.gold",
+     "over": "div#turn",
+     "text": "氷"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.gold",
+     "size": "180×30",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.gold",
+     "over": "div#turn",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.gold",
+     "size": "180×30",
+     "text": "岩"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.gold",
+     "over": "div#turn",
+     "text": "岩"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.gold",
+     "size": "180×30",
+     "text": "氷"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.gold",
+     "over": "div#turn",
+     "text": "氷"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.gold",
+     "size": "180×30",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.gold",
+     "over": "div#turn",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "大気"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "大気"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "生命"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "生命"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "文明"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "文明"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "もどる"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "もどる"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "温める"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "温める"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "冷やす"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "冷やす"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "雨"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "雨"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "育む"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "育む"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "ゆらぎ"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "ゆらぎ"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "広げる"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "広げる"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "知恵"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "知恵"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "繁栄"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "繁栄"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "探求"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "探求"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "彗星"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "彗星"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "衝突"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "衝突"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "かたむける"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "かたむける"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb",
+     "size": "180×30",
+     "text": "火山"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb",
+     "over": "div#turn",
+     "text": "火山"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button.pb.corner",
+     "size": "103×28",
+     "text": "写す"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.corner",
+     "over": "div#turn",
+     "text": "写す"
+    },
+    {
+     "kind": "小さいボタン",
+     "el": "button#snd",
+     "size": "44×28",
+     "text": ""
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button#snd",
+     "over": "div#turn",
+     "text": ""
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "input",
+     "over": "div#turn",
+     "text": ""
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  },
+  {
+   "view": "ipad 820×1180",
+   "url": "http://127.0.0.1:8123/index.html?era=civ&acts=1",
+   "load_s": 0.33,
+   "shot": "1-ipad.png",
+   "layout": [
+    {
+     "kind": "画面の外にかかる",
+     "el": "i.spark",
+     "rect": [
+      665,
+      1159,
+      891,
+      1174
+     ],
+     "text": ""
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "引力を生む"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "引力を強める"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "降りる"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "岩"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "氷"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "岩"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "氷"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb.gold",
+     "over": "b",
+     "text": "ふしぎな石"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "大気"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "生命"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "文明"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "もどる"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "温める"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "冷やす"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "雨"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "育む"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "ゆらぎ"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "広げる"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "知恵"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "繁栄"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "探求"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "彗星"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "衝突"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "かたむける"
+    },
+    {
+     "kind": "ボタンにかぶる物",
+     "el": "button.pb",
+     "over": "b",
+     "text": "火山"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "button.pb.corner",
+     "over": "canvas#sky",
+     "text": "写す"
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "input",
+     "over": "canvas#sky",
+     "text": ""
+    },
+    {
+     "kind": "ボタンが画面いっぱいの物の下（前の画面に隠れている？）",
+     "el": "input",
+     "over": "canvas#sky",
+     "text": ""
+    }
+   ],
+   "errors": [],
+   "blocked": []
+  }
+ ],
+ "renda": [
+  {
+   "url": "http://127.0.0.1:8123/index.html?era=life&menu=life",
+   "rounds": [
+    {
+     "round": 1,
+     "tapped": [
+      "集める",
+      "写す",
+      "星の あゆみ",
+      "音量",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    },
+    {
+     "round": 2,
+     "tapped": [
+      "集める",
+      "引力を生む",
+      "写す",
+      "星の あゆみ",
+      "音量",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    },
+    {
+     "round": 3,
+     "tapped": [
+      "集める",
+      "引力を生む",
+      "岩",
+      "写す",
+      "星の あゆみ",
+      "音量",
+      "重さ",
+      "裏の数値",
+      "場面",
+      "閉じる",
+      "いつも60こまにする（はかる",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    }
+   ],
+   "shots": [],
+   "errors": [],
+   "fps_after": 60,
+   "frozen": false,
+   "shot_end": "renda-end.png",
+   "save": {
+    "keys": [
+     "hoshikuzu.v1"
+    ],
+    "bad_json": [],
+    "odd": [],
+    "changed": [
+     [
+      "hoshikuzu.v1.universe.tick",
+      0,
+      35
+     ],
+     [
+      "hoshikuzu.v1.universe.stardust",
+      0,
+      86.6
+     ],
+     [
+      "hoshikuzu.v1.universe.totalGathered",
+      0,
+      162
+     ],
+     [
+      "hoshikuzu.v1.universe.collectors",
+      0,
+      3
+     ],
+     [
+      "hoshikuzu.v1.universe.log[0].t",
+      null,
+      2
+     ],
+     [
+      "hoshikuzu.v1.universe.log[1].t",
+      null,
+      2
+     ],
+     [
+      "hoshikuzu.v1.universe.log[2].t",
+      null,
+      2
+     ],
+     [
+      "hoshikuzu.v1.universe.log[3].t",
+      null,
+      2
+     ],
+     [
+      "hoshikuzu.v1.universe.log[4].t",
+      null,
+      3
+     ],
+     [
+      "hoshikuzu.v1.universe.log[5].t",
+      null,
+      3
+     ],
+     [
+      "hoshikuzu.v1.universe.log[6].t",
+      null,
+      3
+     ],
+     [
+      "hoshikuzu.v1.universe.log[7].t",
+      null,
+      3
+     ],
+     [
+      "hoshikuzu.v1.universe.log[8].t",
+      null,
+      3
+     ],
+     [
+      "hoshikuzu.v1.universe.log[9].t",
+      null,
+      3
+     ],
+     [
+      "hoshikuzu.v1.universe.log[10].t",
+      null,
+      4
+     ],
+     [
+      "hoshikuzu.v1.universe.log[11].t",
+      null,
+      4
+     ],
+     [
+      "hoshikuzu.v1.universe.log[12].t",
+      null,
+      4
+     ],
+     [
+      "hoshikuzu.v1.universe.log[13].t",
+      null,
+      4
+     ],
+     [
+      "hoshikuzu.v1.universe.log[14].t",
+      null,
+      4
+     ],
+     [
+      "hoshikuzu.v1.universe.log[15].t",
+      null,
+      4
+     ],
+     [
+      "hoshikuzu.v1.universe.log[16].t",
+      null,
+      4
+     ],
+     [
+      "hoshikuzu.v1.universe.log[17].t",
+      null,
+      5
+     ],
+     [
+      "hoshikuzu.v1.universe.log[18].t",
+      null,
+      5
+     ],
+     [
+      "hoshikuzu.v1.universe.log[19].t",
+      null,
+      5
+     ],
+     [
+      "hoshikuzu.v1.universe.log[20].t",
+      null,
+      5
+     ],
+     [
+      "hoshikuzu.v1.universe.log[21].t",
+      null,
+      5
+     ],
+     [
+      "hoshikuzu.v1.universe.log[22].t",
+      null,
+      5
+     ],
+     [
+      "hoshikuzu.v1.universe.log[23].t",
+      null,
+      6
+     ],
+     [
+      "hoshikuzu.v1.universe.log[24].t",
+      null,
+      6
+     ],
+     [
+      "hoshikuzu.v1.universe.log[25].t",
+      null,
+      6
+     ],
+     [
+      "hoshikuzu.v1.universe.log[26].t",
+      null,
+      6
+     ],
+     [
+      "hoshikuzu.v1.universe.log[27].t",
+      null,
+      6
+     ],
+     [
+      "hoshikuzu.v1.universe.log[28].t",
+      null,
+      6
+     ],
+     [
+      "hoshikuzu.v1.universe.log[29].t",
+      null,
+      8
+     ],
+     [
+      "hoshikuzu.v1.universe.log[30].t",
+      null,
+      8
+     ],
+     [
+      "hoshikuzu.v1.universe.log[31].t",
+      null,
+      8
+     ],
+     [
+      "hoshikuzu.v1.universe.log[32].t",
+      null,
+      8
+     ],
+     [
+      "hoshikuzu.v1.universe.log[33].t",
+      null,
+      8
+     ],
+     [
+      "hoshikuzu.v1.universe.log[34].t",
+      null,
+      9
+     ],
+     [
+      "hoshikuzu.v1.universe.log[35].t",
+      null,
+      9
+     ]
+    ]
+   },
+   "reload": {
+    "shot": "reload.png",
+    "new_errors": [],
+    "same_keys": true
+   }
+  },
+  {
+   "url": "http://127.0.0.1:8123/index.html?era=civ&acts=1",
+   "rounds": [
+    {
+     "round": 1,
+     "tapped": [
+      "集める",
+      "写す",
+      "星の あゆみ",
+      "音量",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    },
+    {
+     "round": 2,
+     "tapped": [
+      "集める",
+      "引力を生む",
+      "写す",
+      "星の あゆみ",
+      "音量",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    },
+    {
+     "round": 3,
+     "tapped": [
+      "集める",
+      "引力を生む",
+      "岩",
+      "写す",
+      "星の あゆみ",
+      "音量",
+      "重さ",
+      "裏の数値",
+      "場面",
+      "閉じる",
+      "いつも60こまにする（はかる",
+      "canvas 20%,25%",
+      "canvas 20%,50%",
+      "canvas 20%,75%",
+      "canvas 50%,25%",
+      "canvas 50%,50%",
+      "canvas 50%,75%",
+      "canvas 80%,25%",
+      "canvas 80%,50%",
+      "canvas 80%,75%"
+     ]
+    }
+   ],
+   "shots": [],
+   "errors": [],
+   "fps_after": 60,
+   "frozen": false,
+   "shot_end": "1-renda-end.png",
+   "save": {
+    "keys": [
+     "hoshikuzu.v1"
+    ],
+    "bad_json": [],
+    "odd": [],
+    "changed": [
+     [
+      "hoshikuzu.v1.universe.tick",
+      0,
+      35
+     ],
+     [
+      "hoshikuzu.v1.universe.stardust",
+      0,
+      86.6
+     ],
+     [
+      "hoshikuzu.v1.universe.totalGathered",
+      0,
+      162
+     ],
+     [
+      "hoshikuzu.v1.universe.collectors",
+      0,
+      3
+     ],
+     [
+      "hoshikuzu.v1.universe.log[0].t",
+      null,
+      2
+     ],
+     [
+      "hoshikuzu.v1.universe.log[1].t",
+      null,
+      2
+     ],
+     [
+      "hoshikuzu.v1.universe.log[2].t",
+      null,
+      2
+     ],
+     [
+      "hoshikuzu.v1.universe.log[3].t",
+      null,
+      2
+     ],
+     [
+      "hoshikuzu.v1.universe.log[4].t",
+      null,
+      3
+     ],
+     [
+      "hoshikuzu.v1.universe.log[5].t",
+      null,
+      3
+     ],
+     [
+      "hoshikuzu.v1.universe.log[6].t",
+      null,
+      3
+     ],
+     [
+      "hoshikuzu.v1.universe.log[7].t",
+      null,
+      3
+     ],
+     [
+      "hoshikuzu.v1.universe.log[8].t",
+      null,
+      3
+     ],
+     [
+      "hoshikuzu.v1.universe.log[9].t",
+      null,
+      3
+     ],
+     [
+      "hoshikuzu.v1.universe.log[10].t",
+      null,
+      4
+     ],
+     [
+      "hoshikuzu.v1.universe.log[11].t",
+      null,
+      4
+     ],
+     [
+      "hoshikuzu.v1.universe.log[12].t",
+      null,
+      4
+     ],
+     [
+      "hoshikuzu.v1.universe.log[13].t",
+      null,
+      4
+     ],
+     [
+      "hoshikuzu.v1.universe.log[14].t",
+      null,
+      4
+     ],
+     [
+      "hoshikuzu.v1.universe.log[15].t",
+      null,
+      4
+     ],
+     [
+      "hoshikuzu.v1.universe.log[16].t",
+      null,
+      4
+     ],
+     [
+      "hoshikuzu.v1.universe.log[17].t",
+      null,
+      5
+     ],
+     [
+      "hoshikuzu.v1.universe.log[18].t",
+      null,
+      5
+     ],
+     [
+      "hoshikuzu.v1.universe.log[19].t",
+      null,
+      5
+     ],
+     [
+      "hoshikuzu.v1.universe.log[20].t",
+      null,
+      5
+     ],
+     [
+      "hoshikuzu.v1.universe.log[21].t",
+      null,
+      5
+     ],
+     [
+      "hoshikuzu.v1.universe.log[22].t",
+      null,
+      5
+     ],
+     [
+      "hoshikuzu.v1.universe.log[23].t",
+      null,
+      6
+     ],
+     [
+      "hoshikuzu.v1.universe.log[24].t",
+      null,
+      6
+     ],
+     [
+      "hoshikuzu.v1.universe.log[25].t",
+      null,
+      6
+     ],
+     [
+      "hoshikuzu.v1.universe.log[26].t",
+      null,
+      6
+     ],
+     [
+      "hoshikuzu.v1.universe.log[27].t",
+      null,
+      6
+     ],
+     [
+      "hoshikuzu.v1.universe.log[28].t",
+      null,
+      6
+     ],
+     [
+      "hoshikuzu.v1.universe.log[29].t",
+      null,
+      8
+     ],
+     [
+      "hoshikuzu.v1.universe.log[30].t",
+      null,
+      8
+     ],
+     [
+      "hoshikuzu.v1.universe.log[31].t",
+      null,
+      8
+     ],
+     [
+      "hoshikuzu.v1.universe.log[32].t",
+      null,
+      8
+     ],
+     [
+      "hoshikuzu.v1.universe.log[33].t",
+      null,
+      8
+     ],
+     [
+      "hoshikuzu.v1.universe.log[34].t",
+      null,
+      8
+     ],
+     [
+      "hoshikuzu.v1.universe.log[35].t",
+      null,
+      9
+     ]
+    ]
+   },
+   "reload": {
+    "shot": "1-reload.png",
+    "new_errors": [],
+    "same_keys": true
+   }
+  }
+ ],
+ "cmds": [],
+ "commit": "0eac7bf"
+}
